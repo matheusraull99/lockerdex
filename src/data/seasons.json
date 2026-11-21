@@ -70,24 +70,6 @@
     ]
    },
    {
-    "key": "StarLight",
-    "name": "Sweet Dreams",
-    "rarity": "mythic",
-    "levels": null,
-    "location": "random",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 301,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StarLight_L.webp",
-      "cost": 2000,
-      "drop": 0.0
-     }
-    ]
-   },
-   {
     "key": "DaffodilChurn",
     "name": "Mini Miku",
     "rarity": "mythic",
@@ -122,6 +104,24 @@
       "fggId": 334,
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_LushlyZest_Cursed_ui_v1_1_Alpha_L.webp",
       "cost": 2400,
+      "drop": 0.0
+     }
+    ]
+   },
+   {
+    "key": "StarLight",
+    "name": "Sweet Dreams",
+    "rarity": "mythic",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 301,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StarLight_L.webp",
+      "cost": 2000,
       "drop": 0.0
      }
     ]
@@ -247,7 +247,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",

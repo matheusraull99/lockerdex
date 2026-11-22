@@ -76,7 +76,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -133,7 +133,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -247,7 +247,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": false,
+    "isNew": true,
     "slots": [
      {
       "variant": "base",
@@ -442,7 +442,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",

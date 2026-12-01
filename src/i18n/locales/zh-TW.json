@@ -310,6 +310,7 @@
     "season.next": "下一季將於{date}開始",
     "season.left": "本季將於{time}結束",
     "season.expected": "預計日期；確切時間會在接近結束時確認。",
+    "season.unknownEnd": "結束日期尚未公布。",
     "week.title": "本週",
     "week.mon.name": "升級加成",
     "week.mon.desc": "傳說和神話精靈更常出現，精靈升級速度提升至 2×，回收還能獲得 2× 精靈晶塵。",

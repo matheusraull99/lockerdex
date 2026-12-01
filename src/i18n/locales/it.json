@@ -310,6 +310,7 @@
     "season.next": "Inizio della prossima stagione: {date}",
     "season.left": "La stagione finisce {time}",
     "season.expected": "Data prevista; l’orario esatto viene confermato verso la fine.",
+    "season.unknownEnd": "La data di fine non è ancora stata annunciata.",
     "week.title": "Questa settimana",
     "week.mon.name": "Bonus livello",
     "week.mon.desc": "Gli spiritelli leggendari e mitici compaiono più spesso, gli spiritelli salgono di livello 2× più in fretta e le estrazioni danno 2× Polvere di Spiritello.",

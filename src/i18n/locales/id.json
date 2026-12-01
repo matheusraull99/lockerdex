@@ -310,6 +310,7 @@
     "season.next": "Season berikutnya dimulai pada {date}",
     "season.left": "Season berakhir {time}",
     "season.expected": "Tanggal perkiraan; jam pastinya dikonfirmasi menjelang akhir season.",
+    "season.unknownEnd": "Tanggal berakhirnya belum diumumkan.",
     "week.title": "Minggu ini",
     "week.mon.name": "Bonus naik level",
     "week.mon.desc": "Sprite Legendaris dan Mitis lebih sering muncul, sprite naik level 2× lebih cepat, dan ekstraksi memberi 2× Sprite Dust.",

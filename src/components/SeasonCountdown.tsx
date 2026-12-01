@@ -12,7 +12,7 @@ export function SeasonCountdown({ heading: H = "h1" }: { heading?: "h1" | "h2" }
     return () => clearInterval(id);
   }, []);
 
-  const left = Math.max(0, Date.parse(SEASON_END) - now);
+  const left = SEASON_END ? Math.max(0, Date.parse(SEASON_END) - now) : 0;
   const parts: [number, Intl.NumberFormatOptions["unit"]][] = [
     [Math.floor(left / 86400000), "day"],
     [Math.floor(left / 3600000) % 24, "hour"],
@@ -24,21 +24,24 @@ export function SeasonCountdown({ heading: H = "h1" }: { heading?: "h1" | "h2" }
     <>
       <header className="page-h">
         <H>{seasonName(t, SEASON_NOW)}</H>
-        <p>{t("season.ends", { date: fmtDate(lang, SEASON_END) })}</p>
+        <p>{SEASON_END ? t("season.ends", { date: fmtDate(lang, SEASON_END) }) : t("season.unknownEnd")}</p>
       </header>
-      <div className="countdown" role="timer" aria-live="off">
-        {parts.map(([n, unit]) => {
-          const label = new Intl.NumberFormat(lang, { style: "unit", unit, unitDisplay: "long" }).formatToParts(n).filter((p) => p.type === "unit").map((p) => p.value).join("");
-          return (
-            <div key={unit}>
-              <b>{String(n).padStart(2, "0")}</b>
-              <span>{label}</span>
-            </div>
-          );
-        })}
-      </div>
-      <p>{t("season.next", { date: fmtDate(lang, NEXT_SEASON_START) })}</p>
-      <p className="note">{t("season.expected")}</p>
+      {/* sem data de fim anunciada: nada de relógio zerado */}
+      {SEASON_END && (
+        <div className="countdown" role="timer" aria-live="off">
+          {parts.map(([n, unit]) => {
+            const label = new Intl.NumberFormat(lang, { style: "unit", unit, unitDisplay: "long" }).formatToParts(n).filter((p) => p.type === "unit").map((p) => p.value).join("");
+            return (
+              <div key={unit}>
+                <b>{String(n).padStart(2, "0")}</b>
+                <span>{label}</span>
+              </div>
+            );
+          })}
+        </div>
+      )}
+      {NEXT_SEASON_START && <p>{t("season.next", { date: fmtDate(lang, NEXT_SEASON_START) })}</p>}
+      {SEASON_END && <p className="note">{t("season.expected")}</p>}
     </>
   );
 }

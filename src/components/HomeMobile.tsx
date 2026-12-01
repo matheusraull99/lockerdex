@@ -62,6 +62,7 @@ export function MyAlbumCard() {
 export function SeasonStrip() {
   const { t, lang } = useI18n();
   const now = useNow(30_000);
+  if (!SEASON_END) return null; // fim da temporada ainda não anunciado
   const left = Math.max(0, Date.parse(SEASON_END) - now);
   const unit = (n: number, u: "day" | "hour" | "minute") =>
     new Intl.NumberFormat(lang, { style: "unit", unit: u, unitDisplay: "narrow" }).formatToParts(n).map((p) => (p.type === "unit" ? <small key={p.type}>{p.value}</small> : p.value));

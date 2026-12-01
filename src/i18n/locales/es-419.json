@@ -310,6 +310,7 @@
     "season.next": "La próxima temporada empieza el {date}",
     "season.left": "La temporada termina {time}",
     "season.expected": "Fecha estimada; la hora exacta se confirma cerca del final.",
+    "season.unknownEnd": "Aún no se anunció la fecha de fin.",
     "week.title": "Esta semana",
     "week.mon.name": "Bono de nivel",
     "week.mon.desc": "Aparecen más espíritus legendarios y míticos, los espíritus suben de nivel 2× más rápido y las extracciones dan 2× polvo de espíritu.",

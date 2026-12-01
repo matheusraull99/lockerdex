@@ -310,6 +310,7 @@
     "season.next": "다음 시즌 시작: {date}",
     "season.left": "{time} 시즌 종료",
     "season.expected": "예상 날짜예요. 정확한 시간은 종료가 가까워지면 확정돼요.",
+    "season.unknownEnd": "종료일은 아직 발표되지 않았어요.",
     "week.title": "이번 주",
     "week.mon.name": "레벨업 보너스",
     "week.mon.desc": "전설·신화 정령이 더 자주 나오고, 정령 레벨업이 2× 빨라지며, 회수 시 정령 가루를 2× 받아요.",

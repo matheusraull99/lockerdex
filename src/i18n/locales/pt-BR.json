@@ -331,6 +331,7 @@
     "season.next": "A próxima temporada começa em {date}",
     "season.left": "A temporada acaba {time}",
     "season.expected": "Data prevista; o horário exato é confirmado perto do fim.",
+    "season.unknownEnd": "A data de fim ainda não foi anunciada.",
     "week.title": "Esta semana",
     "week.mon.name": "Bônus de nível",
     "week.mon.desc": "Lendários e Míticos aparecem mais, os elementais sobem de nível 2× mais rápido e as extrações dão 2× Poeira Elemental.",

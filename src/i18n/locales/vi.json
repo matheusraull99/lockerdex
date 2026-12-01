@@ -310,6 +310,7 @@
     "season.next": "Mùa tiếp theo bắt đầu ngày {date}",
     "season.left": "Mùa kết thúc {time}",
     "season.expected": "Ngày dự kiến; giờ chính xác sẽ được xác nhận khi gần kết thúc.",
+    "season.unknownEnd": "Ngày kết thúc chưa được công bố.",
     "week.title": "Tuần này",
     "week.mon.name": "Thưởng lên cấp",
     "week.mon.desc": "Sprite Huyền thoại và Thần thoại xuất hiện thường xuyên hơn, sprite lên cấp nhanh hơn 2× và mỗi lần trích xuất cho 2× Bụi Sprite.",

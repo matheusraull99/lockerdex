@@ -310,6 +310,7 @@
     "season.next": "次のシーズンは{date}に開始",
     "season.left": "{time}にシーズン終了",
     "season.expected": "予定日です。正確な時刻は終了が近づくと確定します。",
+    "season.unknownEnd": "終了日はまだ発表されていません。",
     "week.title": "今週",
     "week.mon.name": "レベルアップボーナス",
     "week.mon.desc": "レジェンドとミシックの精霊が出やすくなり、精霊のレベルアップが2×速く、抽出で獲得する精霊ダストも2×になります。",

@@ -331,6 +331,7 @@
     "season.next": "Next season starts on {date}",
     "season.left": "Season ends {time}",
     "season.expected": "Expected date; the exact time is confirmed closer to the end.",
+    "season.unknownEnd": "The end date hasn't been announced yet.",
     "week.title": "This week",
     "week.mon.name": "Level-up bonus",
     "week.mon.desc": "Legendary and Mythic sprites show up more often, sprites level up 2× faster and extractions give 2× Sprite Dust.",

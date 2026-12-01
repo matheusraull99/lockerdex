@@ -310,6 +310,7 @@
     "season.next": "Sonraki sezonun başlangıcı: {date}",
     "season.left": "Sezon {time} bitiyor",
     "season.expected": "Tahmini tarih; kesin saat sona doğru netleşir.",
+    "season.unknownEnd": "Bitiş tarihi henüz açıklanmadı.",
     "week.title": "Bu hafta",
     "week.mon.name": "Seviye bonusu",
     "week.mon.desc": "Efsanevi ve Mitik büyücükler daha sık çıkar, büyücükler 2× daha hızlı seviye atlar ve çıkarmalar 2× Büyücük Tozu verir.",

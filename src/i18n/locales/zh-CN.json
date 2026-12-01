@@ -310,6 +310,7 @@
     "season.next": "下个赛季将于{date}开始",
     "season.left": "赛季将于{time}结束",
     "season.expected": "预计日期；确切时间将在临近结束时确认。",
+    "season.unknownEnd": "结束日期尚未公布。",
     "week.title": "本周",
     "week.mon.name": "升级加成",
     "week.mon.desc": "传说和神话精灵更常出现，精灵升级速度提升至 2×，回收还能获得 2× 精灵晶尘。",

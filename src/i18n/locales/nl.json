@@ -310,6 +310,7 @@
     "season.next": "Het volgende seizoen begint op {date}",
     "season.left": "Het seizoen eindigt {time}",
     "season.expected": "Verwachte datum; het exacte tijdstip wordt tegen het einde bevestigd.",
+    "season.unknownEnd": "De einddatum is nog niet aangekondigd.",
     "week.title": "Deze week",
     "week.mon.name": "Levelbonus",
     "week.mon.desc": "Legendarische en mythische sprites verschijnen vaker, sprites stijgen 2× sneller in level en extracties leveren 2× Sprite Dust op.",

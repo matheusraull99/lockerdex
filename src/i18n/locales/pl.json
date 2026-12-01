@@ -310,6 +310,7 @@
     "season.next": "Następny sezon startuje {date}",
     "season.left": "Sezon kończy się {time}",
     "season.expected": "Przewidywana data; dokładna godzina zostanie potwierdzona bliżej końca.",
+    "season.unknownEnd": "Data zakończenia nie została jeszcze ogłoszona.",
     "week.title": "W tym tygodniu",
     "week.mon.name": "Bonus do poziomu",
     "week.mon.desc": "Legendarne i mityczne duszki pojawiają się częściej, duszki awansują 2× szybciej, a ekstrakcje dają 2× więcej Pyłu Duszka.",

@@ -203,7 +203,7 @@ export function SpritesPage() {
         <h1 className="hero-h">
           <span className="hero-season">{seasonName(t, season)}</span>
           <span className="hero-count">{t("progress.have", { owned: nf(c.owned), total: nf(c.total) })}</span>
-          {season.current && sameSeason(season, SEASON_NOW) && Date.parse(SEASON_END) > Date.now() && (
+          {season.current && sameSeason(season, SEASON_NOW) && SEASON_END && Date.parse(SEASON_END) > Date.now() && (
             <a className="hero-ends" href={href("season")}>
               {t("season.left", { time: relTime(lang, Date.parse(SEASON_END)) })}
             </a>

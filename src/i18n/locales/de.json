@@ -310,6 +310,7 @@
     "season.next": "Die nächste Saison startet am {date}",
     "season.left": "Die Saison endet {time}",
     "season.expected": "Voraussichtliches Datum; die genaue Uhrzeit wird kurz vor Schluss bestätigt.",
+    "season.unknownEnd": "Das Enddatum wurde noch nicht angekündigt.",
     "week.title": "Diese Woche",
     "week.mon.name": "Stufenbonus",
     "week.mon.desc": "Legendäre und mythische Geister tauchen öfter auf, Geister steigen 2× schneller auf und Extraktionen bringen 2× Geisterstaub.",

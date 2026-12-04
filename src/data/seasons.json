@@ -223,24 +223,6 @@
     ]
    },
    {
-    "key": "FeedJet",
-    "name": "Transponder Snail",
-    "rarity": "legendary",
-    "levels": null,
-    "location": "random",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 314,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_FeedJet_L.webp",
-      "cost": 1750,
-      "drop": 0.0
-     }
-    ]
-   },
-   {
     "key": "WhiteTiger",
     "name": "Sir Oscar the Second",
     "rarity": "legendary",
@@ -275,6 +257,24 @@
       "fggId": 329,
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_WhiteTiger_Cursed_L.webp",
       "cost": 2100,
+      "drop": 0.0
+     }
+    ]
+   },
+   {
+    "key": "FeedJet",
+    "name": "Transponder Snail",
+    "rarity": "legendary",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 314,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_FeedJet_L.webp",
+      "cost": 1750,
       "drop": 0.0
      }
     ]

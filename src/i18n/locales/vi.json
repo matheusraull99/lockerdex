@@ -378,7 +378,7 @@
     "jeweled": { "label": "Fortune", "bonus": "Hiện các rương ở gần." },
     "cursed": { "label": "Cursed", "bonus": "Tăng cơ hội gặp biến thể sprite hiếm, nhưng nước sẽ gây sát thương cho bạn." },
     "i": { "label": "Infinite", "bonus": "" },
-    "specialevent": { "label": "Special Event", "bonus": "" }
+    "specialevent": { "label": "Sự kiện đặc biệt", "bonus": "" }
   },
   "locations": {
     "random": "Ngẫu nhiên, trong rương và thùng tiếp tế",
@@ -464,15 +464,15 @@
     "YortMelee": { "name": "Zee", "ability": ["Nhận lượt lướt Zero Point hồi phục.", "Số lượt tối đa tăng và thời gian hồi giảm theo mỗi lần Lên cấp!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Tăng sát thương Cuốc chim, đồng thời nhận tăng tốc độ tạm thời khi Lá chắn của bạn bị phá vỡ.", "Sát thương Cuốc chim và tăng tốc độ tăng theo mỗi lần Lên cấp!"] },
     "PirateCalamari": { "name": "Squiplash", "ability": ["Triển khai Lựu đạn Khói Hồi máu khi máu thấp.", "Giảm thời gian hồi chiêu và tăng thời gian hiệu lực cùng lượng hồi máu theo mỗi lần Lên cấp!"] },
-    "Infinity": { "name": "Fin", "ability": ["While you're an Infinite and at max level, you can equip 2 Infinite rarity items.", "Eliminating other Infinites levels this sprite up to max."] },
-    "Nox": { "name": "Nox", "ability": ["All cooldown and recharge times are reduced!", "Reduction increases with each Level Up!"] },
-    "Commando": { "name": "Cammo", "ability": ["Gain ammo with each Level Up!", "At max level, each elimination grants ammo!"] },
-    "Assassin": { "name": "Dirk", "ability": ["Remaining crouched for a few seconds grants cloak for a duration.", "Duration increases with each Level Up!"] },
-    "Burdee": { "name": "Burdie", "ability": ["Allies near you get a portion of any healing consumable you use.", "Shared amount increases with each Level Up!"] },
-    "Forageable": { "name": "Durrry", "ability": ["Chance to find food when looting containers and food grants bonus healing!", "Chance increases with each Level Up!"] },
-    "Knight": { "name": "Maddival", "ability": ["When your shield breaks, a shield bubble jr.", "spawns on top of you!", "Bubble duration increases with each Level Up!"] },
-    "Bookwyrm": { "name": "Specks", "ability": ["Sprites in your inventory gain a percentage of the Sprite XP you gain.", "Percentage increases with each Level Up!"] },
-    "Triage": { "name": "Stitchup", "ability": ["All healing effects now heal for more!", "Bonus increases with each Level Up!"] },
-    "Motorhead": { "name": "Fixem", "ability": ["Vehicles you ride have extra health and consume fuel more slowly.", "Extra health increases with each Level Up!"] }
+    "Infinity": { "name": "Fin", "ability": ["Khi bạn là Infinite và ở cấp tối đa, bạn có thể trang bị 2 vật phẩm độ hiếm Infinite.", "Hạ gục các Infinite khác giúp sprite này lên cấp tối đa."] },
+    "Nox": { "name": "Nox", "ability": ["Mọi thời gian hồi chiêu và nạp lại đều giảm.", "Mức giảm tăng theo mỗi cấp."] },
+    "Commando": { "name": "Cammo", "ability": ["Bạn nhận đạn mỗi khi lên cấp.", "Ở cấp tối đa, mỗi lần hạ gục đều cho đạn."] },
+    "Assassin": { "name": "Dirk", "ability": ["Ngồi xuống vài giây sẽ giúp bạn tàng hình trong thời gian ngắn.", "Thời gian tăng theo mỗi cấp."] },
+    "Burdee": { "name": "Burdie", "ability": ["Đồng đội gần bạn nhận một phần từ mọi vật phẩm hồi máu bạn dùng.", "Phần chia sẻ tăng theo mỗi cấp."] },
+    "Forageable": { "name": "Durrry", "ability": ["Có cơ hội tìm thấy đồ ăn khi lục thùng, và đồ ăn hồi máu nhiều hơn.", "Cơ hội tăng theo mỗi cấp."] },
+    "Knight": { "name": "Maddival", "ability": ["Khi khiên của bạn vỡ, một Bong bóng Khiên Jr. sẽ được triển khai.", "Nó xuất hiện ngay trên người bạn.", "Thời gian của bong bóng tăng theo mỗi cấp."] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Các sprite trong túi đồ nhận một phần trăm EXP sprite bạn kiếm được.", "Phần trăm tăng theo mỗi cấp."] },
+    "Triage": { "name": "Stitchup", "ability": ["Mọi hiệu ứng hồi máu đều hồi nhiều hơn.", "Phần thưởng tăng theo mỗi cấp."] },
+    "Motorhead": { "name": "Fixem", "ability": ["Phương tiện bạn đi có thêm máu và tốn ít nhiên liệu hơn.", "Lượng máu thêm tăng theo mỗi cấp."] }
   }
 }

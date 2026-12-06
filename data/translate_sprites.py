@@ -106,9 +106,11 @@ def translate_gemini(key, lang, examples, todo):
         except Exception as e:
             print(f"  {lang}: {model} falhou ({e})")
             continue
-        if valid(out, todo):
+        # Às vezes o modelo devolve o texto em inglês (06/12: pt-BR, fr e vi): isso não conta como tradução.
+        echoed = lang != "en" and valid(out, todo) and sum(out[k]["ability"] == v["ability"] for k, v in todo.items()) > len(todo) // 2
+        if valid(out, todo) and not echoed:
             return {k: {"name": out[k]["name"].strip(), "ability": [a.strip() for a in out[k]["ability"]]} for k in todo}
-        print(f"  {lang}: {model} devolveu um JSON fora do formato")
+        print(f"  {lang}: {model} devolveu {'o texto em inglês' if echoed else 'um JSON fora do formato'}")
     return None
 
 

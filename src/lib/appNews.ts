@@ -11,6 +11,11 @@ export interface AppNewsItem {
 
 export const APP_NEWS: AppNewsItem[] = [
   {
+    date: "2026-12-06",
+    pt: ["Fortnite Infinite chegou ao álbum", "A temporada nova (Infinite T1) com 10 elementais (Fin, Nox, Dirk, Cammo, Burdie, Durrry, Maddival, Specks, Stitchup e Fixem) e as variantes Infinito e Evento Especial."],
+    en: ["Fortnite Infinite is in the album", "The new season (Infinite S1) with 10 Sprites (Fin, Nox, Dirk, Cammo, Burdie, Durrry, Maddival, Specks, Stitchup and Fixem) and the Infinite and Special Event variants."],
+  },
+  {
     date: "2026-11-05",
     pt: ["Compartilhar com 5 modelos", "Cartão, Vitrine, Me ajuda a fechar, Página de álbum e Duelo, com prévia antes de baixar. E o link da coleção para mandar a um amigo e fazer o Duelo."],
     en: ["Share with 5 templates", "Collector card, Showcase, Help me finish, Album page and Duel, with a preview before downloading. Plus your collection link to send a friend for the Duel."],

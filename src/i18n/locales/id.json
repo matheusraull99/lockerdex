@@ -378,7 +378,7 @@
     "jeweled": { "label": "Keberuntungan", "bonus": "Menampilkan peti di sekitar." },
     "cursed": { "label": "Terkutuk", "bonus": "Meningkatkan peluang varian sprite langka, tetapi air melukaimu." },
     "i": { "label": "Infinite", "bonus": "" },
-    "specialevent": { "label": "Special Event", "bonus": "" }
+    "specialevent": { "label": "Event Spesial", "bonus": "" }
   },
   "locations": {
     "random": "Acak, di peti dan supply drop",

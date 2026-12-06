@@ -445,7 +445,7 @@
       "bonus": ""
     },
     "specialevent": {
-      "label": "Special Event",
+      "label": "Evento Especial",
       "bonus": ""
     }
   },
@@ -950,72 +950,72 @@
     "Infinity": {
       "name": "Fin",
       "ability": [
-        "While you're an Infinite and at max level, you can equip 2 Infinite rarity items.",
-        "Eliminating other Infinites levels this sprite up to max."
+        "Enquanto você for um Infinito e estiver no nível máximo, pode equipar 2 itens de raridade Infinita.",
+        "Eliminar outros Infinitos sobe este elemental até o nível máximo."
       ]
     },
     "Nox": {
       "name": "Nox",
       "ability": [
-        "All cooldown and recharge times are reduced!",
-        "Reduction increases with each Level Up!"
+        "Todos os tempos de recarga e de espera são reduzidos.",
+        "A redução aumenta a cada nível."
       ]
     },
     "Commando": {
       "name": "Cammo",
       "ability": [
-        "Gain ammo with each Level Up!",
-        "At max level, each elimination grants ammo!"
+        "Você ganha munição a cada nível.",
+        "No nível máximo, cada eliminação dá munição."
       ]
     },
     "Assassin": {
       "name": "Dirk",
       "ability": [
-        "Remaining crouched for a few seconds grants cloak for a duration.",
-        "Duration increases with each Level Up!"
+        "Ficar agachado por alguns segundos dá camuflagem por pouco tempo.",
+        "A duração aumenta a cada nível."
       ]
     },
     "Burdee": {
       "name": "Burdie",
       "ability": [
-        "Allies near you get a portion of any healing consumable you use.",
-        "Shared amount increases with each Level Up!"
+        "Aliados perto de você recebem parte de qualquer item de cura que você usar.",
+        "A parte dividida aumenta a cada nível."
       ]
     },
     "Forageable": {
       "name": "Durrry",
       "ability": [
-        "Chance to find food when looting containers and food grants bonus healing!",
-        "Chance increases with each Level Up!"
+        "Dá uma chance de achar comida ao saquear contêineres, e a comida cura a mais.",
+        "A chance aumenta a cada nível."
       ]
     },
     "Knight": {
       "name": "Maddival",
       "ability": [
-        "When your shield breaks, a shield bubble jr.",
-        "spawns on top of you!",
-        "Bubble duration increases with each Level Up!"
+        "Quando o seu Escudo quebra, uma Bolha de Escudo Jr. é ativada.",
+        "Ela aparece em cima de você.",
+        "A duração da bolha aumenta a cada nível."
       ]
     },
     "Bookwyrm": {
       "name": "Specks",
       "ability": [
-        "Sprites in your inventory gain a percentage of the Sprite XP you gain.",
-        "Percentage increases with each Level Up!"
+        "Os elementais no seu inventário ganham uma porcentagem da EXP de elemental que você ganhar.",
+        "A porcentagem aumenta a cada nível."
       ]
     },
     "Triage": {
       "name": "Stitchup",
       "ability": [
-        "All healing effects now heal for more!",
-        "Bonus increases with each Level Up!"
+        "Todos os efeitos de cura curam mais.",
+        "O bônus aumenta a cada nível."
       ]
     },
     "Motorhead": {
       "name": "Fixem",
       "ability": [
-        "Vehicles you ride have extra health and consume fuel more slowly.",
-        "Extra health increases with each Level Up!"
+        "Os veículos em que você anda têm vida extra e gastam combustível mais devagar.",
+        "A vida extra aumenta a cada nível."
       ]
     }
   }

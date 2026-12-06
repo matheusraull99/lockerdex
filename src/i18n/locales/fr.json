@@ -464,15 +464,15 @@
     "YortMelee": { "name": "Zee", "ability": ["Accorde des charges de dash du Point Zéro régénérantes.", "Les charges max augmentent et le temps de recharge diminue à chaque montée de niveau !"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Accorde des dégâts de Pioche augmentés, donne aussi un boost de vitesse temporaire quand votre Bouclier se brise.", "Dégâts de Pioche et boost de vitesse augmentés à chaque montée de niveau !"] },
     "PirateCalamari": { "name": "Squiplash", "ability": ["Déploie une Bombe fumigène de soin à faible santé.", "Temps de recharge réduit et durée et soin augmentés à chaque montée de niveau !"] },
-    "Infinity": { "name": "Fin", "ability": ["While you're an Infinite and at max level, you can equip 2 Infinite rarity items.", "Éliminer d'autres Infinites monte ce sprite au niveau max !"] },
-    "Nox": { "name": "Nox", "ability": ["Tous les temps de recharge sont réduits !", "Réduction augmentée à chaque montée de niveau !"] },
-    "Commando": { "name": "Cammo", "ability": ["Gagnez des munitions à chaque montée de niveau !", "Au niveau max, chaque élimination accorde des munitions !"] },
-    "Assassin": { "name": "Dirk", "ability": ["Remaining crouched for a few seconds grants cloak for a duration.", "Durée augmentée à chaque montée de niveau !"] },
-    "Burdee": { "name": "Burdie", "ability": ["Allies near you get a portion of any healing consumable you use.", "Quantité partagée augmentée à chaque montée de niveau !"] },
-    "Forageable": { "name": "Durrry", "ability": ["Chance to find food when looting containers and food grants bonus healing!", "Chance augmentée à chaque montée de niveau !"] },
-    "Knight": { "name": "Maddival", "ability": ["Quand votre Bouclier se brise, une mini bulle protectrice", "apparaît sur vous !", "Durée de la bulle augmentée à chaque montée de niveau !"] },
-    "Bookwyrm": { "name": "Specks", "ability": ["Sprites in your inventory gain a percentage of the Sprite XP you gain.", "Pourcentage augmenté à chaque montée de niveau !"] },
-    "Triage": { "name": "Stitchup", "ability": ["All healing effects now heal for more!", "Bonus augmenté à chaque montée de niveau !"] },
-    "Motorhead": { "name": "Fixem", "ability": ["Vehicles you ride have extra health and consume fuel more slowly.", "Santé supplémentaire augmentée à chaque montée de niveau !"] }
+    "Infinity": { "name": "Fin", "ability": ["Tant que tu es un Infini et au niveau maximum, tu peux équiper 2 objets de rareté Infinie.", "Éliminer d'autres Infinis fait monter cet esprit au niveau maximum."] },
+    "Nox": { "name": "Nox", "ability": ["Tous les temps de recharge sont réduits.", "La réduction augmente à chaque niveau."] },
+    "Commando": { "name": "Cammo", "ability": ["Tu gagnes des munitions à chaque niveau.", "Au niveau maximum, chaque élimination donne des munitions."] },
+    "Assassin": { "name": "Dirk", "ability": ["Rester accroupi quelques secondes te rend invisible pendant un court instant.", "La durée augmente à chaque niveau."] },
+    "Burdee": { "name": "Burdie", "ability": ["Les alliés proches reçoivent une partie de chaque soin que tu consommes.", "La part partagée augmente à chaque niveau."] },
+    "Forageable": { "name": "Durrry", "ability": ["Donne une chance de trouver de la nourriture en fouillant les conteneurs, et la nourriture soigne davantage.", "La chance augmente à chaque niveau."] },
+    "Knight": { "name": "Maddival", "ability": ["Quand ton bouclier se brise, une Bulle de bouclier Jr. se déploie.", "Elle apparaît sur toi.", "La durée de la bulle augmente à chaque niveau."] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Les esprits de ton inventaire gagnent un pourcentage de l'EXP d'esprit que tu gagnes.", "Le pourcentage augmente à chaque niveau."] },
+    "Triage": { "name": "Stitchup", "ability": ["Tous les effets de soin soignent davantage.", "Le bonus augmente à chaque niveau."] },
+    "Motorhead": { "name": "Fixem", "ability": ["Les véhicules que tu conduis ont plus de points de vie et consomment moins de carburant.", "Les points de vie en plus augmentent à chaque niveau."] }
   }
 }

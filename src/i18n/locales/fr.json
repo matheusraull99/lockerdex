@@ -376,7 +376,9 @@
     "quack": { "label": "Quack", "bonus": "Booste tous les esprits que vous portez avec de l’XP d’esprit supplémentaire chaque fois qu’ils gagnent de l’XP." },
     "tricktreat": { "label": "Des bonbons ou un sort", "bonus": "" },
     "jeweled": { "label": "Fortune", "bonus": "Révèle les coffres à proximité." },
-    "cursed": { "label": "Maudit", "bonus": "Augmente les chances de variantes rares d'esprits, mais l'eau vous inflige des dégâts." }
+    "cursed": { "label": "Maudit", "bonus": "Augmente les chances de variantes rares d'esprits, mais l'eau vous inflige des dégâts." },
+    "i": { "label": "Infini", "bonus": "" },
+    "specialevent": { "label": "Événement Spécial", "bonus": "" }
   },
   "locations": {
     "random": "Au hasard, dans les coffres et les largages de ravitaillement",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Accorde une Bulle d'amitié en faisant une emote avec d'autres joueurs.", "Temps de recharge réduit à chaque montée de niveau !"] },
     "YortMelee": { "name": "Zee", "ability": ["Accorde des charges de dash du Point Zéro régénérantes.", "Les charges max augmentent et le temps de recharge diminue à chaque montée de niveau !"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Accorde des dégâts de Pioche augmentés, donne aussi un boost de vitesse temporaire quand votre Bouclier se brise.", "Dégâts de Pioche et boost de vitesse augmentés à chaque montée de niveau !"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["Déploie une Bombe fumigène de soin à faible santé.", "Temps de recharge réduit et durée et soin augmentés à chaque montée de niveau !"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["Déploie une Bombe fumigène de soin à faible santé.", "Temps de recharge réduit et durée et soin augmentés à chaque montée de niveau !"] },
+    "Infinity": { "name": "Fin", "ability": ["While you're an Infinite and at max level, you can equip 2 Infinite rarity items.", "Éliminer d'autres Infinites monte ce sprite au niveau max !"] },
+    "Nox": { "name": "Nox", "ability": ["Tous les temps de recharge sont réduits !", "Réduction augmentée à chaque montée de niveau !"] },
+    "Commando": { "name": "Cammo", "ability": ["Gagnez des munitions à chaque montée de niveau !", "Au niveau max, chaque élimination accorde des munitions !"] },
+    "Assassin": { "name": "Dirk", "ability": ["Remaining crouched for a few seconds grants cloak for a duration.", "Durée augmentée à chaque montée de niveau !"] },
+    "Burdee": { "name": "Burdie", "ability": ["Allies near you get a portion of any healing consumable you use.", "Quantité partagée augmentée à chaque montée de niveau !"] },
+    "Forageable": { "name": "Durrry", "ability": ["Chance to find food when looting containers and food grants bonus healing!", "Chance augmentée à chaque montée de niveau !"] },
+    "Knight": { "name": "Maddival", "ability": ["Quand votre Bouclier se brise, une mini bulle protectrice", "apparaît sur vous !", "Durée de la bulle augmentée à chaque montée de niveau !"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Sprites in your inventory gain a percentage of the Sprite XP you gain.", "Pourcentage augmenté à chaque montée de niveau !"] },
+    "Triage": { "name": "Stitchup", "ability": ["All healing effects now heal for more!", "Bonus augmenté à chaque montée de niveau !"] },
+    "Motorhead": { "name": "Fixem", "ability": ["Vehicles you ride have extra health and consume fuel more slowly.", "Santé supplémentaire augmentée à chaque montée de niveau !"] }
   }
 }

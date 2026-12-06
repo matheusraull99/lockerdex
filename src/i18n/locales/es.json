@@ -376,7 +376,9 @@
     "quack": { "label": "Quack", "bonus": "Potencia a todos los espíritus que llevas con PE de espíritu extra siempre que ganan PE." },
     "tricktreat": { "label": "Truco o trato", "bonus": "" },
     "jeweled": { "label": "Fortuna", "bonus": "Revela los cofres cercanos." },
-    "cursed": { "label": "Maldito", "bonus": "Aumenta la probabilidad de variantes raras de espíritus, pero el agua te hace daño." }
+    "cursed": { "label": "Maldito", "bonus": "Aumenta la probabilidad de variantes raras de espíritus, pero el agua te hace daño." },
+    "i": { "label": "Infinito", "bonus": "" },
+    "specialevent": { "label": "Evento especial", "bonus": "" }
   },
   "locations": {
     "random": "Al azar, en cofres y envíos de suministros",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Otorga una Burbuja de Amistad al usar un gesto con otros jugadores.", "Menor tiempo de recarga con cada Subida de Nivel!"] },
     "YortMelee": { "name": "Zee", "ability": ["Otorga cargas de esprint de Punto Cero que se regeneran.", "Aumenta el número máximo de cargas y el tiempo de recarga disminuye con cada Subida de Nivel!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Otorga mayor daño de pico y también otorga un aumento de velocidad temporal cuando tu escudo se rompe.", "Mayor daño de pico y aumento de velocidad con cada Subida de Nivel!"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["Despliega una Bomba de Humo Curativa con poca salud.", "Menor tiempo de recarga y mayor duración y curación con cada Subida de Nivel!"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["Despliega una Bomba de Humo Curativa con poca salud.", "Menor tiempo de recarga y mayor duración y curación con cada Subida de Nivel!"] },
+    "Infinity": { "name": "Fin", "ability": ["Mientras seas un Infinito y estés en el nivel máximo, puedes equipar 2 objetos de rareza Infinito.", "Eliminar a otros Infinitos sube de nivel a este sprite hasta el máximo."] },
+    "Nox": { "name": "Nox", "ability": ["¡Se reducen todos los tiempos de recarga y reutilización!", "¡La reducción aumenta con cada Subida de Nivel!"] },
+    "Commando": { "name": "Cammo", "ability": ["¡Consigue munición con cada Subida de Nivel!", "¡En el nivel máximo, cada eliminación otorga munición!"] },
+    "Assassin": { "name": "Dirk", "ability": ["Permanecer agachado durante unos segundos otorga invisibilidad durante un tiempo.", "¡La duración aumenta con cada Subida de Nivel!"] },
+    "Burdee": { "name": "Burdie", "ability": ["Los aliados cerca de ti reciben una porción de cualquier consumible curativo que uses.", "¡La cantidad compartida aumenta con cada Subida de Nivel!"] },
+    "Forageable": { "name": "Durrry", "ability": ["¡Probabilidad de encontrar comida al registrar contenedores y la comida otorga curación adicional!", "¡La probabilidad aumenta con cada Subida de Nivel!"] },
+    "Knight": { "name": "Maddival", "ability": ["Cuando tu escudo se rompe, aparece una miniburbuja de escudo", "¡sobre ti!", "¡La duración de la burbuja aumenta con cada Subida de Nivel!"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Los sprites en tu inventario obtienen un porcentaje de la EXP de sprite que consigues.", "¡El porcentaje aumenta con cada Subida de Nivel!"] },
+    "Triage": { "name": "Stitchup", "ability": ["¡Todos los efectos curativos ahora curan más!", "¡La bonificación aumenta con cada Subida de Nivel!"] },
+    "Motorhead": { "name": "Fixem", "ability": ["Los vehículos que conduzcas tienen salud adicional y consumen combustible más lentamente.", "¡La salud adicional aumenta con cada Subida de Nivel!"] }
   }
 }

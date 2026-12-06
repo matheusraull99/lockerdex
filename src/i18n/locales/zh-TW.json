@@ -376,7 +376,9 @@
     "quack": { "label": "嘎嘎", "bonus": "你攜帶的所有精靈每次獲得 XP 時，都會額外獲得精靈 XP。" },
     "tricktreat": { "label": "不給糖就搗蛋", "bonus": "" },
     "jeweled": { "label": "Fortune", "bonus": "顯示附近的寶箱。" },
-    "cursed": { "label": "Cursed", "bonus": "提高稀有精靈變體的機率，但水會對你造成傷害。" }
+    "cursed": { "label": "Cursed", "bonus": "提高稀有精靈變體的機率，但水會對你造成傷害。" },
+    "i": { "label": "Infinite", "bonus": "" },
+    "specialevent": { "label": "Special Event", "bonus": "" }
   },
   "locations": {
     "random": "隨機出現在寶箱和補給空投中",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["與其他玩家表情時獲得友誼泡泡。", "每升一級，冷卻時間減少！"] },
     "YortMelee": { "name": "Zee", "ability": ["獲得再生零點衝刺充能。", "隨著等級提升，最大充能增加且充能時間減少！"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["增加十字鎬傷害，並在護盾破裂時獲得暫時的速度提升。", "每升一級，十字鎬傷害和速度提升！"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["生命值低時部署治療煙霧彈。", "每升一級，冷卻時間減少，持續時間和治療量增加！"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["生命值低時部署治療煙霧彈。", "每升一級，冷卻時間減少，持續時間和治療量增加！"] },
+    "Infinity": { "name": "Fin", "ability": ["當你是 Infinite 且達到最高等級時，你可以裝備 2 個 Infinite 稀有度道具。", "淘汰其他 Infinite 可將此精靈升級至最高等級。"] },
+    "Nox": { "name": "Nox", "ability": ["所有冷卻和充能時間減少！", "每升一級，減免效果增加！"] },
+    "Commando": { "name": "Cammo", "ability": ["每升一級獲得彈藥！", "達到最高等級時，每次淘汰都會獲得彈藥！"] },
+    "Assassin": { "name": "Dirk", "ability": ["保持蹲伏幾秒鐘即可獲得持續一段時間的隱形效果。", "每升一級，持續時間增加！"] },
+    "Burdee": { "name": "Burdie", "ability": ["你附近的隊友可以獲得你使用的任何治療消耗品的一部分效果。", "每升一級，共享的數量增加！"] },
+    "Forageable": { "name": "Durrry", "ability": ["搜刮容器時有機會找到食物，且食物會給予額外治療！", "每升一級，機率增加！"] },
+    "Knight": { "name": "Maddival", "ability": ["當你的護盾破裂時，一個護盾泡泡 Jr.", "會在你身上生成！", "每升一級，泡泡持續時間增加！"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["你背包中的精靈可以獲得你獲得的精靈經驗值的一定比例。", "每升一級，比例增加！"] },
+    "Triage": { "name": "Stitchup", "ability": ["所有治療效果現在恢復更多生命值！", "每升一級，額外效果增加！"] },
+    "Motorhead": { "name": "Fixem", "ability": ["你駕駛的載具擁有額外生命值且燃料消耗更慢。", "每升一級，額外生命值增加！"] }
   }
 }

@@ -439,6 +439,14 @@
     "cursed": {
       "label": "Maldito",
       "bonus": "Aumenta a chance de variantes raras de Elemental, mas a água causa dano em você."
+    },
+    "i": {
+      "label": "Infinito",
+      "bonus": ""
+    },
+    "specialevent": {
+      "label": "Special Event",
+      "bonus": ""
     }
   },
   "locations": {
@@ -937,6 +945,77 @@
       "ability": [
         "Implanta uma Bomba de Fumaça Curativa com pouca vida.",
         "Tempo de recarga reduzido e duração e cura aumentadas a cada Subida de Nível!"
+      ]
+    },
+    "Infinity": {
+      "name": "Fin",
+      "ability": [
+        "While you're an Infinite and at max level, you can equip 2 Infinite rarity items.",
+        "Eliminating other Infinites levels this sprite up to max."
+      ]
+    },
+    "Nox": {
+      "name": "Nox",
+      "ability": [
+        "All cooldown and recharge times are reduced!",
+        "Reduction increases with each Level Up!"
+      ]
+    },
+    "Commando": {
+      "name": "Cammo",
+      "ability": [
+        "Gain ammo with each Level Up!",
+        "At max level, each elimination grants ammo!"
+      ]
+    },
+    "Assassin": {
+      "name": "Dirk",
+      "ability": [
+        "Remaining crouched for a few seconds grants cloak for a duration.",
+        "Duration increases with each Level Up!"
+      ]
+    },
+    "Burdee": {
+      "name": "Burdie",
+      "ability": [
+        "Allies near you get a portion of any healing consumable you use.",
+        "Shared amount increases with each Level Up!"
+      ]
+    },
+    "Forageable": {
+      "name": "Durrry",
+      "ability": [
+        "Chance to find food when looting containers and food grants bonus healing!",
+        "Chance increases with each Level Up!"
+      ]
+    },
+    "Knight": {
+      "name": "Maddival",
+      "ability": [
+        "When your shield breaks, a shield bubble jr.",
+        "spawns on top of you!",
+        "Bubble duration increases with each Level Up!"
+      ]
+    },
+    "Bookwyrm": {
+      "name": "Specks",
+      "ability": [
+        "Sprites in your inventory gain a percentage of the Sprite XP you gain.",
+        "Percentage increases with each Level Up!"
+      ]
+    },
+    "Triage": {
+      "name": "Stitchup",
+      "ability": [
+        "All healing effects now heal for more!",
+        "Bonus increases with each Level Up!"
+      ]
+    },
+    "Motorhead": {
+      "name": "Fixem",
+      "ability": [
+        "Vehicles you ride have extra health and consume fuel more slowly.",
+        "Extra health increases with each Level Up!"
       ]
     }
   }

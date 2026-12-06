@@ -376,7 +376,9 @@
     "quack": { "label": "Kwak", "bonus": "Geeft elke sprite die je bij je hebt extra sprite-XP telkens als ze XP krijgen." },
     "tricktreat": { "label": "Trick or Treat", "bonus": "" },
     "jeweled": { "label": "Fortune", "bonus": "Toont kisten in de buurt." },
-    "cursed": { "label": "Cursed", "bonus": "Vergroot de kans op zeldzame sprite-varianten, maar water doet je schade." }
+    "cursed": { "label": "Cursed", "bonus": "Vergroot de kans op zeldzame sprite-varianten, maar water doet je schade." },
+    "i": { "label": "Oneindig", "bonus": "" },
+    "specialevent": { "label": "Special Event", "bonus": "" }
   },
   "locations": {
     "random": "Willekeurig, in kisten en supply drops",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Geeft een Vriendschapsbubbel bij het uitvoeren van een emote met andere spelers.", "Afkoeltijd neemt af bij elke Level Up!"] },
     "YortMelee": { "name": "Zee", "ability": ["Geeft regenererende Nulpunt-dash-ladingen.", "Maximale ladingen nemen toe en oplaadtijd neemt af bij elke Level Up!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Geeft verhoogde Pikhouweel-schade, geeft ook een tijdelijke snelheidsboost wanneer je schild breekt.", "Verhoogde Pikhouweel-schade en snelheidsboost bij elke Level Up!"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["Zet een Helende Rookbom in bij lage gezondheid.", "Verminderde afkoeltijd en verhoogde duur en genezing bij elke Level Up!"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["Zet een Helende Rookbom in bij lage gezondheid.", "Verminderde afkoeltijd en verhoogde duur en genezing bij elke Level Up!"] },
+    "Infinity": { "name": "Fin", "ability": ["Als je een Infinite bent en op max level bent, kun je 2 items van Infinite-zeldzaamheid uitrusten.", "Het elimineren van andere Infinites brengt deze Sprite naar max level."] },
+    "Nox": { "name": "Nox", "ability": ["Alle afkoel- en oplaadtijden zijn verminderd!", "Vermindering neemt toe bij elke Level Up!"] },
+    "Commando": { "name": "Cammo", "ability": ["Krijg munitie bij elke Level Up!", "Op max level geeft elke eliminatie munitie!"] },
+    "Assassin": { "name": "Dirk", "ability": ["Een paar seconden gehurkt blijven geeft camouflage voor een bepaalde duur.", "Duur neemt toe bij elke Level Up!"] },
+    "Burdee": { "name": "Burdie", "ability": ["Bondgenoten in je buurt krijgen een deel van elk helend verbruiksitem dat je gebruikt.", "Gedeelde hoeveelheid neemt toe bij elke Level Up!"] },
+    "Forageable": { "name": "Durrry", "ability": ["Kans om voedsel te vinden bij het doorzoeken van containers en voedsel geeft bonusgenezing!", "Kans neemt toe bij elke Level Up!"] },
+    "Knight": { "name": "Maddival", "ability": ["Wanneer je schild breekt, verschijnt er een Schildbubbel Jr.", "bovenop je!", "Bubbelduur neemt toe bij elke Level Up!"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Sprites in je inventaris krijgen een percentage van de Sprite-XP die je verdient.", "Percentage neemt toe bij elke Level Up!"] },
+    "Triage": { "name": "Stitchup", "ability": ["Alle helende effecten genezen nu meer!", "Bonus neemt toe bij elke Level Up!"] },
+    "Motorhead": { "name": "Fixem", "ability": ["Voertuigen waarin je rijdt hebben extra gezondheid en verbruiken langzamer brandstof.", "Extra gezondheid neemt toe bij elke Level Up!"] }
   }
 }

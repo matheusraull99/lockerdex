@@ -376,7 +376,9 @@
     "quack": { "label": "Quack", "bonus": "Verstärkt jeden Geist, den du bei dir trägst, mit zusätzlichen Geister-EP, sobald er EP erhält." },
     "tricktreat": { "label": "Süßes oder Saures", "bonus": "" },
     "jeweled": { "label": "Glück", "bonus": "Zeigt Truhen in der Nähe an." },
-    "cursed": { "label": "Verflucht", "bonus": "Erhöht die Chance auf seltene Geister-Varianten, aber Wasser fügt dir Schaden zu." }
+    "cursed": { "label": "Verflucht", "bonus": "Erhöht die Chance auf seltene Geister-Varianten, aber Wasser fügt dir Schaden zu." },
+    "i": { "label": "Unendlich", "bonus": "" },
+    "specialevent": { "label": "Spezialereignis", "bonus": "" }
   },
   "locations": {
     "random": "Zufällig, in Truhen und Nachschublieferungen",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Gewährt eine Freundschaftsblase beim Emoten mit anderen Spielern.", "Verringerte Abklingzeit mit jedem Stufenaufstieg!"] },
     "YortMelee": { "name": "Zee", "ability": ["Gewährt sich regenerierende Nullpunkt-Sprint-Ladungen.", "Maximale Ladungen steigen und die Aufladezeit sinkt mit jedem Stufenaufstieg!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Gewährt erhöhten Spitzhackenschaden und einen temporären Geschwindigkeitsschub, wenn dein Schild zerbricht.", "Erhöhter Spitzhackenschaden und Geschwindigkeitsschub mit jedem Stufenaufstieg!"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["Setzt eine Heilende Rauchbombe bei niedriger Gesundheit ein.", "Verringerte Abklingzeit und erhöhte Dauer und Heilung mit jedem Stufenaufstieg!"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["Setzt eine Heilende Rauchbombe bei niedriger Gesundheit ein.", "Verringerte Abklingzeit und erhöhte Dauer und Heilung mit jedem Stufenaufstieg!"] },
+    "Infinity": { "name": "Fin", "ability": ["Solange du ein Infinite bist und dich auf der Maximalstufe befindest, kannst du 2 Gegenstände der Seltenheit Infinite ausrüsten.", "Das Eliminieren anderer Infinites bringt diesen Sprite auf die Maximalstufe."] },
+    "Nox": { "name": "Nox", "ability": ["Alle Abkling- und Aufladezeiten sind verringert!", "Die Verringerung erhöht sich mit jedem Stufenaufstieg!"] },
+    "Commando": { "name": "Cammo", "ability": ["Erhalte Munition mit jedem Stufenaufstieg!", "Auf der Maximalstufe gewährt jede Eliminierung Munition!"] },
+    "Assassin": { "name": "Dirk", "ability": ["Wenn du einige Sekunden lang geduckt bleibst, wirst du für eine gewisse Dauer unsichtbar.", "Die Dauer erhöht sich mit jedem Stufenaufstieg!"] },
+    "Burdee": { "name": "Burdie", "ability": ["Verbündete in deiner Nähe erhalten einen Teil aller Heilungsverbrauchsmaterialien, die du benutzt.", "Der geteilte Betrag erhöht sich mit jedem Stufenaufstieg!"] },
+    "Forageable": { "name": "Durrry", "ability": ["Chance, beim Durchsuchen von Behältern Nahrung zu finden, und Nahrung gewährt Bonusheilung!", "Die Chance erhöht sich mit jedem Stufenaufstieg!"] },
+    "Knight": { "name": "Maddival", "ability": ["Wenn dein Schild zerbricht, spawnt eine", "Schildblase (Jr.) über dir!", "Die Blasendauer erhöht sich mit jedem Stufenaufstieg!"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Sprites in deinem Inventar erhalten einen Prozentsatz der Sprite-EP, die du erhältst.", "Der Prozentsatz erhöht sich mit jedem Stufenaufstieg!"] },
+    "Triage": { "name": "Stitchup", "ability": ["Alle Heilungseffekte heilen jetzt mehr!", "Der Bonus erhöht sich mit jedem Stufenaufstieg!"] },
+    "Motorhead": { "name": "Fixem", "ability": ["Fahrzeuge, die du fährst, haben mehr Leben und verbrauchen langsamer Kraftstoff.", "Das Extraleben erhöht sich mit jedem Stufenaufstieg!"] }
   }
 }

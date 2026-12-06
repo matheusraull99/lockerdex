@@ -376,7 +376,9 @@
     "quack": { "label": "Kwak", "bonus": "Zwiększa PD wszystkich noszonych duszków: zdobywają dodatkowe PD duszka za każdym razem, gdy zdobywają PD." },
     "tricktreat": { "label": "Cukierek albo psikus", "bonus": "" },
     "jeweled": { "label": "Fortunny", "bonus": "Ujawnia pobliskie skrzynie." },
-    "cursed": { "label": "Przeklęty", "bonus": "Zwiększa szansę na rzadkie warianty duszków, ale woda zadaje ci obrażenia." }
+    "cursed": { "label": "Przeklęty", "bonus": "Zwiększa szansę na rzadkie warianty duszków, ale woda zadaje ci obrażenia." },
+    "i": { "label": "Nieskończony", "bonus": "" },
+    "specialevent": { "label": "Wydarzenie specjalne", "bonus": "" }
   },
   "locations": {
     "random": "Losowo, w skrzyniach i zrzutach zaopatrzenia",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Daje Bańkę Przyjaźni podczas emotkowania z innymi graczami.", "Skrócony czas odnowienia z każdym awansem!"] },
     "YortMelee": { "name": "Zee", "ability": ["Daje odnawiające się ładunki doskoku Punktu Zerowego.", "Maksymalna liczba ładunków rośnie, a czas odnowienia skraca się z każdym awansem!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Zwiększa obrażenia kilofa, daje też tymczasowe przyspieszenie, gdy twoja osłona pęka.", "Zwiększone obrażenia kilofa i przyspieszenie z każdym awansem!"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["Rozstawia leczniczy granat dymny przy niskim poziomie zdrowia.", "Skrócony czas odnowienia oraz zwiększony czas trwania i leczenie z każdym awansem!"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["Rozstawia leczniczy granat dymny przy niskim poziomie zdrowia.", "Skrócony czas odnowienia oraz zwiększony czas trwania i leczenie z każdym awansem!"] },
+    "Infinity": { "name": "Fin", "ability": ["Gdy masz status Infinity i maksymalny poziom, możesz wyposażyć 2 przedmioty rzadkości Infinity.", "Eliminowanie innych graczy Infinity awansuje ten duszek do maksimum."] },
+    "Nox": { "name": "Nox", "ability": ["Wszystkie czasy odnowienia i ładowania są skrócone!", "Redukcja rośnie z każdym awansem!"] },
+    "Commando": { "name": "Cammo", "ability": ["Zyskaj amunicję z każdym awansem!", "Na maksymalnym poziomie każda eliminacja daje amunicję!"] },
+    "Assassin": { "name": "Dirk", "ability": ["Pozostawanie w kucnięciu przez kilka sekund daje kamuflaż na określony czas.", "Czas trwania rośnie z każdym awansem!"] },
+    "Burdee": { "name": "Burdie", "ability": ["Sojusznicy w pobliżu otrzymują część każdego użytego przez ciebie przedmiotu leczącego.", "Współdzielona ilość rośnie z każdym awansem!"] },
+    "Forageable": { "name": "Durrry", "ability": ["Szansa na znalezienie jedzenia podczas przeszukiwania pojemników, a jedzenie daje dodatkowe leczenie!", "Szansa rośnie z każdym awansem!"] },
+    "Knight": { "name": "Maddival", "ability": ["Gdy twoja osłona pęka, mniejsza bańka osłony", "pojawi się na tobie!", "Czas trwania bańki rośnie z każdym awansem!"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Duszki w twoim ekwipunku otrzymują procent zdobywanego przez ciebie PD duszka.", "Procent rośnie z każdym awansem!"] },
+    "Triage": { "name": "Stitchup", "ability": ["Wszystkie efekty leczące leczą teraz więcej!", "Bonus rośnie z każdym awansem!"] },
+    "Motorhead": { "name": "Fixem", "ability": ["Pojazd, którym kierujesz, ma więcej zdrowia i zużywa mniej paliwa.", "Dodatkowe zdrowie rośnie z każdym awansem!"] }
   }
 }

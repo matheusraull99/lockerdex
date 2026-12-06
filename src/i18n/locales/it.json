@@ -376,7 +376,9 @@
     "quack": { "label": "Quack", "bonus": "Potenzia ogni spiritello che porti con PE spiritello extra ogni volta che guadagna PE." },
     "tricktreat": { "label": "Dolcetto o scherzetto", "bonus": "" },
     "jeweled": { "label": "Fortuna", "bonus": "Rivela i forzieri vicini." },
-    "cursed": { "label": "Maledetto", "bonus": "Aumenta la probabilità di varianti rare degli spiritelli, ma l'acqua ti danneggia." }
+    "cursed": { "label": "Maledetto", "bonus": "Aumenta la probabilità di varianti rare degli spiritelli, ma l'acqua ti danneggia." },
+    "i": { "label": "Infinite", "bonus": "" },
+    "specialevent": { "label": "Evento speciale", "bonus": "" }
   },
   "locations": {
     "random": "Casuale, nei forzieri e nei rifornimenti",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Concede una Bolla dell'Amicizia quando fai un'emote con altri giocatori.", "Tempo di ricarica ridotto a ogni Aumento di livello!"] },
     "YortMelee": { "name": "Zee", "ability": ["Concede cariche di scatto Punto Zero rigeneranti.", "Cariche massime aumentate e tempo di ricarica ridotto a ogni Aumento di livello!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Concede danno del piccone aumentato e concede un potenziamento temporaneo alla velocità quando il tuo scudo si rompe.", "Danno del piccone aumentato e potenziamento alla velocità a ogni Aumento di livello!"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["Schiera una Bomba Fumogena Curativa con poca salute.", "Tempo di ricarica ridotto e durata e cura aumentate a ogni Aumento di livello!"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["Schiera una Bomba Fumogena Curativa con poca salute.", "Tempo di ricarica ridotto e durata e cura aumentate a ogni Aumento di livello!"] },
+    "Infinity": { "name": "Fin", "ability": ["Mentre sei un Infinite e al livello massimo, puoi equipaggiare 2 oggetti rarità Infinite.", "Eliminare altri Infinite fa salire di livello questo Sprite fino al massimo."] },
+    "Nox": { "name": "Nox", "ability": ["Tutti i tempi di ricarica e recupero sono ridotti!", "La riduzione aumenta a ogni Aumento di livello!"] },
+    "Commando": { "name": "Cammo", "ability": ["Ottieni munizioni a ogni Aumento di livello!", "Al livello massimo, ogni eliminazione concede munizioni!"] },
+    "Assassin": { "name": "Dirk", "ability": ["Rimanere accovacciati per qualche secondo concede l'occultamento per una durata.", "La durata aumenta a ogni Aumento di livello!"] },
+    "Burdee": { "name": "Burdie", "ability": ["Gli alleati vicini a te ricevono una parte di qualsiasi consumabile curativo usi.", "La quantità condivisa aumenta a ogni Aumento di livello!"] },
+    "Forageable": { "name": "Durrry", "ability": ["Probabilità di trovare cibo quando saccheggi i contenitori e il cibo concede cura bonus!", "La probabilità aumenta a ogni Aumento di livello!"] },
+    "Knight": { "name": "Maddival", "ability": ["Quando il tuo scudo si rompe, appare una bolla scudo jr.", "sopra di te!", "La durata della bolla aumenta a ogni Aumento di livello!"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Gli Sprite nel tuo inventario ottengono una percentuale di XP Sprite che guadagni.", "La percentuale aumenta a ogni Aumento di livello!"] },
+    "Triage": { "name": "Stitchup", "ability": ["Tutti gli effetti di cura ora curano di più!", "Il bonus aumenta a ogni Aumento di livello!"] },
+    "Motorhead": { "name": "Fixem", "ability": ["I veicoli che guidi hanno salute extra e consumano carburante più lentamente.", "La salute extra aumenta a ogni Aumento di livello!"] }
   }
 }

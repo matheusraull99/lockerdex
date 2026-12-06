@@ -376,7 +376,9 @@
     "quack": { "label": "Vak", "bonus": "Taşıdığın tüm büyücüklere, XP kazandıklarında ekstra büyücük XP'si verir." },
     "tricktreat": { "label": "Şeker mi Şaka mı", "bonus": "" },
     "jeweled": { "label": "Fortune", "bonus": "Yakındaki sandıkları gösterir." },
-    "cursed": { "label": "Cursed", "bonus": "Nadir büyücük varyantı şansını artırır ama su sana hasar verir." }
+    "cursed": { "label": "Cursed", "bonus": "Nadir büyücük varyantı şansını artırır ama su sana hasar verir." },
+    "i": { "label": "İnfinite", "bonus": "" },
+    "specialevent": { "label": "Özel Etkinlik", "bonus": "" }
   },
   "locations": {
     "random": "Rastgele, sandıklarda ve ikmal kutularında",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Diğer oyuncularla emote yaparken bir Dostluk Balonu kazandırır.", "Her Seviye Atlamayla bekleme süresi azalır!"] },
     "YortMelee": { "name": "Zee", "ability": ["Yenilenen Sıfır Noktası atılma yükleri kazandırır.", "Maksimum yükler artar ve yeniden dolum süresi Seviye Atlamayla azalır!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Kazma hasarını artırır, ayrıca Kalkanın kırıldığında geçici bir hız artışı verir.", "Her Seviye Atlamayla artan Kazma hasarı ve hız artışı!"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["Düşük sağlıkta bir İyileştirici Sis Bombası konuşlandırır.", "Her Seviye Atlamayla azalan bekleme süresi ve artan süre ve iyileştirme!"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["Düşük sağlıkta bir İyileştirici Sis Bombası konuşlandırır.", "Her Seviye Atlamayla azalan bekleme süresi ve artan süre ve iyileştirme!"] },
+    "Infinity": { "name": "Fin", "ability": ["Bir Infinite'ken ve maksimum seviyedeyken 2 Infinite nadirliğinde eşya kuşanabilirsin.", "Diğer Infinite'leri eliminate etmek bu sprite'ı maksimum seviyeye çıkarır."] },
+    "Nox": { "name": "Nox", "ability": ["Tüm bekleme ve yeniden dolum süreleri azalır!", "Her Seviye Atlamayla azalma miktarı artar!"] },
+    "Commando": { "name": "Cammo", "ability": ["Her Seviye Atlamayla mermi kazan!", "Maksimum seviyede, her elimination mermi kazandırır!"] },
+    "Assassin": { "name": "Dirk", "ability": ["Birkaç saniye çömelik kalmak belirli bir süreliğine görünmezlik verir.", "Her Seviye Atlamayla süre artar!"] },
+    "Burdee": { "name": "Burdie", "ability": ["Yakınındaki müttefikler, kullandığın herhangi bir iyileştirici tüketilebilir eşyanın bir kısmını alır.", "Her Seviye Atlamayla paylaşılan miktar artar!"] },
+    "Forageable": { "name": "Durrry", "ability": ["Konteynerları yağmalarken yiyecek bulma şansı ve yiyecekler bonus iyileştirme sağlar!", "Her Seviye Atlamayla şans artar!"] },
+    "Knight": { "name": "Maddival", "ability": ["Kalkanın kırıldığında, bulunduğun yerde bir küçük kalkan balonu", "belirir!", "Her Seviye Atlamayla balon süresi artar!"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Envanterindeki Spritelar, kazandığın Sprite XP'sinin bir yüzdesini kazanır.", "Her Seviye Atlamayla yüzde artar!"] },
+    "Triage": { "name": "Stitchup", "ability": ["Tüm iyileştirme etkileri artık daha fazla iyileştirir!", "Her Seviye Atlamayla bonus artar!"] },
+    "Motorhead": { "name": "Fixem", "ability": ["Sürücüsü olduğun araçlar ekstra sağlığa sahip olur ve yakıtı daha yavaş tüketir.", "Her Seviye Atlamayla ekstra sağlık artar!"] }
   }
 }

@@ -376,7 +376,9 @@
     "quack": { "label": "Quack", "bonus": "Reforça todos os elementais que transportas com XP de elemental extra sempre que ganham XP." },
     "tricktreat": { "label": "Doçura ou Travessura", "bonus": "" },
     "jeweled": { "label": "Valioso", "bonus": "Revela Baús próximos." },
-    "cursed": { "label": "Maldito", "bonus": "Aumenta a probabilidade de variantes raras de elementais, mas a água causa-te dano." }
+    "cursed": { "label": "Maldito", "bonus": "Aumenta a probabilidade de variantes raras de elementais, mas a água causa-te dano." },
+    "i": { "label": "Infinita", "bonus": "" },
+    "specialevent": { "label": "Evento Especial", "bonus": "" }
   },
   "locations": {
     "random": "Aleatório, em baús e entregas de abastecimentos",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Concede uma Bolha de Amizade ao fazer um gesto com outros jogadores.", "Tempo de espera reduzido a cada subida de nível!"] },
     "YortMelee": { "name": "Zee", "ability": ["Concede cargas de corrida do Ponto Zero regeneradoras.", "As cargas máximas aumentam e o tempo de recarga diminui a cada subida de nível!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Concede dano aumentado da Picareta, também concede um aumento temporário de velocidade quando o teu escudo quebra.", "Dano da Picareta aumentado e aumento de velocidade a cada subida de nível!"] },
-    "PirateCalamari": { "name": "Salpicão", "ability": ["Lança uma Bomba de Fumo Curativa com pouca vida.", "Tempo de espera reduzido e duração e cura aumentadas a cada subida de nível!"] }
+    "PirateCalamari": { "name": "Salpicão", "ability": ["Lança uma Bomba de Fumo Curativa com pouca vida.", "Tempo de espera reduzido e duração e cura aumentadas a cada subida de nível!"] },
+    "Infinity": { "name": "Fin", "ability": ["Enquanto és um Infinito e estás no nível máximo, podes equipar 2 itens de raridade Infinito.", "Eliminar outros Infinitos faz subir este elemental de nível até ao máximo."] },
+    "Nox": { "name": "Nox", "ability": ["Todos os tempos de espera e de recarga são reduzidos!", "Redução aumentada a cada subida de nível!"] },
+    "Commando": { "name": "Cammo", "ability": ["Ganha munição a cada subida de nível!", "No nível máximo, cada eliminação concede munição!"] },
+    "Assassin": { "name": "Dirk", "ability": ["Manter-te agachado durante alguns segundos concede camuflagem durante uma duração.", "Duração aumentada a cada subida de nível!"] },
+    "Burdee": { "name": "Burdie", "ability": ["Os aliados perto de ti recebem uma porção de qualquer consumível de cura que uses.", "Quantidade partilhada aumentada a cada subida de nível!"] },
+    "Forageable": { "name": "Durrry", "ability": ["Probabilidade de encontrar comida ao pilhar recipientes e a comida concede cura bónus!", "Probabilidade aumentada a cada subida de nível!"] },
+    "Knight": { "name": "Maddival", "ability": ["Quando o teu escudo quebra, uma bolha de escudo jr.", "aparece em cima de ti!", "Duração da bolha aumentada a cada subida de nível!"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Os elementais no teu inventário ganham uma percentagem da XP de elemental que ganhas.", "Percentagem aumentada a cada subida de nível!"] },
+    "Triage": { "name": "Stitchup", "ability": ["Todos os efeitos de cura curam agora mais!", "Bónus aumentado a cada subida de nível!"] },
+    "Motorhead": { "name": "Fixem", "ability": ["Os veículos que conduzes têm vida extra e consomem combustível mais devagar.", "Vida extra aumentada a cada subida de nível!"] }
   }
 }

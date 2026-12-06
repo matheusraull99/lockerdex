@@ -376,7 +376,9 @@
     "quack": { "label": "Kwek", "bonus": "Memberi semua sprite yang kamu bawa tambahan XP sprite setiap kali mereka mendapat XP." },
     "tricktreat": { "label": "Trick or Treat", "bonus": "" },
     "jeweled": { "label": "Keberuntungan", "bonus": "Menampilkan peti di sekitar." },
-    "cursed": { "label": "Terkutuk", "bonus": "Meningkatkan peluang varian sprite langka, tetapi air melukaimu." }
+    "cursed": { "label": "Terkutuk", "bonus": "Meningkatkan peluang varian sprite langka, tetapi air melukaimu." },
+    "i": { "label": "Infinite", "bonus": "" },
+    "specialevent": { "label": "Special Event", "bonus": "" }
   },
   "locations": {
     "random": "Acak, di peti dan supply drop",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["Memberi Gelembung Persahabatan saat beremote dengan pemain lain.", "Cooldown berkurang di tiap Level Up!"] },
     "YortMelee": { "name": "Zee", "ability": ["Memberi charge dash Zero Point yang memulihkan diri.", "Maks charge meningkat dan waktu isi ulang berkurang di tiap Level Up!"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["Memberi peningkatan damage Pickaxe, juga memberi peningkatan kecepatan sementara saat Shield-mu hancur.", "Peningkatan damage Pickaxe dan peningkatan kecepatan di tiap Level Up!"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["Mengerahkan Bom Asap Penyembuh saat health rendah.", "Cooldown berkurang dan durasi serta penyembuhan meningkat di tiap Level Up!"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["Mengerahkan Bom Asap Penyembuh saat health rendah.", "Cooldown berkurang dan durasi serta penyembuhan meningkat di tiap Level Up!"] },
+    "Infinity": { "name": "Fin", "ability": ["Saat kamu menjadi Infinite dan berada di level maks, kamu dapat melengkapi 2 item kelangkaan Infinite.", "Mengeliminasi Infinite lain menaikkan level sprite ini hingga maks."] },
+    "Nox": { "name": "Nox", "ability": ["Semua waktu cooldown dan isi ulang berkurang!", "Pengurangan meningkat di tiap Level Up!"] },
+    "Commando": { "name": "Cammo", "ability": ["Dapatkan ammo di tiap Level Up!", "Di level maks, setiap eliminasi memberi ammo!"] },
+    "Assassin": { "name": "Dirk", "ability": ["Tetap berjongkok selama beberapa detik akan memberi efek cloak selama durasi tertentu.", "Durasi meningkat di tiap Level Up!"] },
+    "Burdee": { "name": "Burdie", "ability": ["Rekan satu tim di dekatmu mendapatkan sebagian dari consumable penyembuh yang kamu gunakan.", "Jumlah yang dibagikan meningkat di tiap Level Up!"] },
+    "Forageable": { "name": "Durrry", "ability": ["Peluang menemukan makanan saat membuka container dan makanan memberi penyembuhan bonus!", "Peluang meningkat di tiap Level Up!"] },
+    "Knight": { "name": "Maddival", "ability": ["Saat shield-mu hancur, sebuah shield bubble jr.", "muncul di atasmu!", "Durasi bubble meningkat di tiap Level Up!"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["Sprite di dalam inventory-mu mendapatkan persentase dari XP Sprite yang kamu peroleh.", "Persentase meningkat di tiap Level Up!"] },
+    "Triage": { "name": "Stitchup", "ability": ["Semua efek penyembuhan kini memulihkan lebih banyak!", "Bonus meningkat di tiap Level Up!"] },
+    "Motorhead": { "name": "Fixem", "ability": ["Kendaraan yang kamu kendarai memiliki health ekstra dan mengonsumsi bahan bakar lebih lambat.", "Health ekstra meningkat di tiap Level Up!"] }
   }
 }

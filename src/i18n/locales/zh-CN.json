@@ -376,7 +376,9 @@
     "quack": { "label": "嘎嘎", "bonus": "你携带的所有精灵每次获得 XP 时，都会额外获得精灵 XP。" },
     "tricktreat": { "label": "不给糖就捣蛋", "bonus": "" },
     "jeweled": { "label": "财富", "bonus": "显示附近的宝箱。" },
-    "cursed": { "label": "诅咒", "bonus": "提高稀有精灵变体的几率，但水会对你造成伤害。" }
+    "cursed": { "label": "诅咒", "bonus": "提高稀有精灵变体的几率，但水会对你造成伤害。" },
+    "i": { "label": "无限", "bonus": "" },
+    "specialevent": { "label": "特别活动", "bonus": "" }
   },
   "locations": {
     "random": "随机出现在宝箱和补给空投中",
@@ -461,6 +463,16 @@
     "DaffodilChurn": { "name": "Mini Miku", "ability": ["与其他玩家做表情时获得一个友谊泡泡。", "每升一级，冷却时间缩短！"] },
     "YortMelee": { "name": "Zee", "ability": ["获得可再生的零点冲刺充能。", "每升一级，最大充能数增加且充能时间缩短！"] },
     "WhiteTiger": { "name": "Sir Oscar the Second", "ability": ["提高镐的伤害，并在护盾破裂时获得短暂的速度提升。", "每升一级，镐的伤害和速度提升效果增加！"] },
-    "PirateCalamari": { "name": "Squiplash", "ability": ["在生命值较低时部署一个治疗烟雾弹。", "每升一级，冷却时间缩短，且持续时间和治疗量增加！"] }
+    "PirateCalamari": { "name": "Squiplash", "ability": ["在生命值较低时部署一个治疗烟雾弹。", "每升一级，冷却时间缩短，且持续时间和治疗量增加！"] },
+    "Infinity": { "name": "Fin", "ability": ["当你处于 Infinite 状态且达到满级时，你可以装备 2 件 Infinite 稀有度物品。", "淘汰其他 Infinites 可以将此精灵升至满级。"] },
+    "Nox": { "name": "Nox", "ability": ["所有冷却和充能时间都会缩短！", "每升一级，缩减效果就会增加！"] },
+    "Commando": { "name": "Cammo", "ability": ["每次升级都能获得弹药！", "达到满级时，每次淘汰都会获得弹药！"] },
+    "Assassin": { "name": "Dirk", "ability": ["保持蹲伏几秒钟即可获得一段时间的隐身效果。", "每升一级，持续时间就会增加！"] },
+    "Burdee": { "name": "Burdie", "ability": ["你附近的队友可以获得你使用的任何治疗消耗品的一部分效果。", "每升一级，共享的数量就会增加！"] },
+    "Forageable": { "name": "Durrry", "ability": ["搜刮容器时有几率找到食物，且食物可提供额外治疗！", "每升一级，几率就会增加！"] },
+    "Knight": { "name": "Maddival", "ability": ["当你的护盾破裂时，一个小型护盾泡泡", "会在你头上生成！", "每升一级，泡泡持续时间就会增加！"] },
+    "Bookwyrm": { "name": "Specks", "ability": ["你背包中的精灵将获得你所获得的精灵经验值的一定比例。", "每升一级，比例就会增加！"] },
+    "Triage": { "name": "Stitchup", "ability": ["所有治疗效果现在可以恢复更多生命值！", "每升一级，额外效果就会增加！"] },
+    "Motorhead": { "name": "Fixem", "ability": ["你驾驶的载具拥有额外生命值且燃料消耗更慢。", "每升一级，额外生命值就会增加！"] }
   }
 }

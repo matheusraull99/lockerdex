@@ -6,6 +6,8 @@
     "season.short": "Г{chapter} С{season}",
     "season.miniLabel": "Глава {chapter} · Мини-сезон",
     "season.miniShort": "Г{chapter} Мини",
+    "season.infiniteLabel": "Fortnite Infinite · Сезон {season}",
+    "season.infiniteShort": "Infinite С{season}",
     "season.current": "Текущий",
     "season.ended": "Завершён",
     "progress.have": "У меня {owned} из {total}",

@@ -6,6 +6,8 @@
     "season.short": "C{chapter} S{season}",
     "season.miniLabel": "第 {chapter} 章 · 迷你赛季",
     "season.miniShort": "C{chapter} 迷你",
+    "season.infiniteLabel": "Fortnite Infinite · 第 {season} 赛季",
+    "season.infiniteShort": "Infinite S{season}",
     "season.current": "当前",
     "season.ended": "已结束",
     "progress.have": "已拥有 {owned} / {total}",

@@ -6,6 +6,8 @@
     "season.short": "R{chapter} S{season}",
     "season.miniLabel": "Rozdział {chapter} · Minisezon",
     "season.miniShort": "R{chapter} Mini",
+    "season.infiniteLabel": "Fortnite Infinite · Sezon {season}",
+    "season.infiniteShort": "Infinite S{season}",
     "season.current": "Obecny",
     "season.ended": "Zakończony",
     "progress.have": "Mam {owned} z {total}",

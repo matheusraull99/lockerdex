@@ -6,6 +6,8 @@
     "season.short": "C{chapter} S{season}",
     "season.miniLabel": "บทที่ {chapter} · มินิซีซัน",
     "season.miniShort": "บท {chapter} มินิ",
+    "season.infiniteLabel": "Fortnite Infinite · ซีซัน {season}",
+    "season.infiniteShort": "Infinite S{season}",
     "season.current": "ปัจจุบัน",
     "season.ended": "จบแล้ว",
     "progress.have": "มีแล้ว {owned} จาก {total}",

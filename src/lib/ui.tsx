@@ -21,14 +21,15 @@ export interface SeasonRef {
   chapter: number;
   season: number;
   mini?: boolean;
+  infinite?: boolean; // Fortnite Infinite (a fase que veio no lugar do Capítulo 8)
 }
 // end/next null: a Epic ainda não anunciou o fim; o site esconde a contagem em vez de inventar uma data.
 const PERIODS: { season: SeasonRef; end: string | null; next: string | null }[] = [
   { season: { chapter: 7, season: 4 }, end: "2026-11-01T09:00:00Z", next: "2026-11-01T14:00:00Z" },
   // Treasure Hunters: depois da manutenção (11h em Brasília) até a chegada do Capítulo 8.
   { season: { chapter: 7, season: 5, mini: true }, end: "2026-12-05T09:00:00Z", next: "2026-12-05T09:00:00Z" },
-  // Capítulo 8 · Temporada 1: fim ainda não anunciado (pôr a data aqui quando sair).
-  { season: { chapter: 8, season: 1 }, end: null, next: null },
+  // Fortnite Infinite · Temporada 1 (desde 05/12/2026): fim ainda não anunciado (pôr a data aqui quando sair).
+  { season: { chapter: 8, season: 1, infinite: true }, end: null, next: null },
 ];
 const PERIOD = PERIODS.find((p) => !p.end || Date.parse(p.end) > Date.now()) ?? PERIODS[PERIODS.length - 1];
 /** A temporada que está rolando no jogo agora (pelo calendário, não pelos dados do álbum). */

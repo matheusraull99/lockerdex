@@ -6,6 +6,8 @@
     "season.short": "C{chapter} S{season}",
     "season.miniLabel": "Bab {chapter} · Musim Mini",
     "season.miniShort": "B{chapter} Mini",
+    "season.infiniteLabel": "Fortnite Infinite · Musim {season}",
+    "season.infiniteShort": "Infinite M{season}",
     "season.current": "Sekarang",
     "season.ended": "Berakhir",
     "progress.have": "Punya {owned} dari {total}",

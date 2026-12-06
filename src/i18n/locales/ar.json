@@ -6,6 +6,8 @@
     "season.short": "ف{chapter} م{season}",
     "season.miniLabel": "الفصل {chapter} · موسم مصغّر",
     "season.miniShort": "ف{chapter} مصغّر",
+    "season.infiniteLabel": "Fortnite Infinite · الموسم {season}",
+    "season.infiniteShort": "Infinite م{season}",
     "season.current": "الحالي",
     "season.ended": "انتهى",
     "progress.have": "لدي {owned} من {total}",

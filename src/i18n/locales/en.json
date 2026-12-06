@@ -9,6 +9,8 @@
     "season.short": "C{chapter} S{season}",
     "season.miniLabel": "Chapter {chapter} · Mini Season",
     "season.miniShort": "C{chapter} Mini",
+    "season.infiniteLabel": "Fortnite Infinite · Season {season}",
+    "season.infiniteShort": "Infinite S{season}",
     "season.current": "Current",
     "season.ended": "Ended",
     "progress.have": "I have {owned} of {total}",

@@ -6,6 +6,8 @@
     "season.short": "H{chapter} S{season}",
     "season.miniLabel": "Hoofdstuk {chapter} · Miniseizoen",
     "season.miniShort": "H{chapter} Mini",
+    "season.infiniteLabel": "Fortnite Infinite · Seizoen {season}",
+    "season.infiniteShort": "Infinite S{season}",
     "season.current": "Huidig",
     "season.ended": "Afgelopen",
     "progress.have": "Ik heb er {owned} van de {total}",

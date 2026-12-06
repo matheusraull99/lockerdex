@@ -6,6 +6,8 @@
     "season.short": "B{chapter} S{season}",
     "season.miniLabel": "Bölüm {chapter} · Mini Sezon",
     "season.miniShort": "B{chapter} Mini",
+    "season.infiniteLabel": "Fortnite Infinite · Sezon {season}",
+    "season.infiniteShort": "Infinite S{season}",
     "season.current": "Güncel",
     "season.ended": "Bitti",
     "progress.have": "Bende {owned}/{total}",

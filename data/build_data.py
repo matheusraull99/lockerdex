@@ -23,16 +23,17 @@ details = json.loads((ROOT / "raw" / "fgg_details.json").read_text(encoding="utf
 # no fortnite.gg (a minitemporada só vira a atual quando os elementais dela aparecerem lá).
 # Temporada que o fortnite.gg trouxer e não estiver aqui entra sozinha como minitemporada do capítulo 7 (aviso no log).
 SEASONS = {
-    "44": {"code": "C8S1", "chapter": 8, "season": 1},  # Capítulo 8, a partir de 05/12/2026 (o id do fortnite.gg é o próximo da lista)
+    # Fortnite Infinite, Temporada 1 (v44.00, 05/12/2026): a Epic não chamou de Capítulo 8. "chapter" 8 fica só para ordenar.
+    "44": {"code": "INF1", "chapter": 8, "season": 1, "infinite": True},
     "43": {"code": "C7MS", "chapter": 7, "season": 5, "mini": True},  # Treasure Hunters, 01/11 a 05/12/2026
     "42": {"code": "C7S4", "chapter": 7, "season": 4},
     "41": {"code": "C7S3", "chapter": 7, "season": 3},
 }
 for sid in sorted({c["season"] for c in cards} - set(SEASONS), key=lambda x: -int(x) if x.isdigit() else 0):
     if sid.isdigit() and int(sid) > 44:
-        # depois do Capítulo 8 T1: temporadas seguintes do capítulo 8 (ajustar o nome quando a Epic anunciar)
-        SEASONS[sid] = {"code": f"C8S{int(sid) - 43}", "chapter": 8, "season": int(sid) - 43}
-        print(f"::warning::temporada {sid} do fortnite.gg não estava em SEASONS: entrou como Capítulo 8 · Temporada {int(sid) - 43}")
+        # depois da Infinite T1: as temporadas seguintes do Fortnite Infinite (ajustar se a Epic mudar o nome)
+        SEASONS[sid] = {"code": f"INF{int(sid) - 43}", "chapter": 8, "season": int(sid) - 43, "infinite": True}
+        print(f"::warning::temporada {sid} do fortnite.gg não estava em SEASONS: entrou como Fortnite Infinite · Temporada {int(sid) - 43}")
 SEASONS = {k: v for k, v in sorted(SEASONS.items(), key=lambda kv: -int(kv[0])) if any(c["season"] == k for c in cards)}
 for i, meta in enumerate(SEASONS.values()):
     meta["current"] = i == 0

@@ -6,6 +6,8 @@
     "season.short": "C{chapter} M{season}",
     "season.miniLabel": "Chương {chapter} · Mùa mini",
     "season.miniShort": "C{chapter} Mini",
+    "season.infiniteLabel": "Fortnite Infinite · Mùa {season}",
+    "season.infiniteShort": "Infinite M{season}",
     "season.current": "Hiện tại",
     "season.ended": "Đã kết thúc",
     "progress.have": "Đã có {owned}/{total}",

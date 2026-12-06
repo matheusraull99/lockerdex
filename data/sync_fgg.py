@@ -24,6 +24,10 @@ def get(path):
     return urllib.request.urlopen(req, timeout=30).read().decode("utf-8")
 
 
+# O fortnite.gg às vezes troca o nome interno de um elemental sem mudar os ids. Aqui o nome antigo é mantido,
+# porque os textos dos 22 idiomas (sprites.<chave>) usam a chave antiga. Em 06/12/2026: Batman virou FossilMeal.
+PARENT_ALIAS = {"FossilMeal": "Batman"}
+
 page = get("/sprites?season=all")
 cards = []
 # Os cards de outras temporadas levam a classe is-hidden e a imagem em data-src.
@@ -33,6 +37,7 @@ for blk in re.split(r"(?=<div class='sprite-card[^']*')", page)[1:]:
     d["href"] = re.search(r"<a class='sprite-art[^']*' href='([^']*)'", blk).group(1)
     d["img"] = re.search(r"<img (?:data-)?src='([^']*)'", blk).group(1)
     d["name"] = html.unescape(re.search(r"<a class='sprite-name'[^>]*>([^<]*)<", blk).group(1))
+    d["parent"] = PARENT_ALIAS.get(d.get("parent", ""), d.get("parent", ""))
     cards.append(d)
 
 seasons = json.loads(subprocess.run(["git", "show", "HEAD:src/data/seasons.json"], capture_output=True, cwd=ROOT.parent).stdout.decode("utf-8"))

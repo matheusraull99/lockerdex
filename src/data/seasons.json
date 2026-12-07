@@ -158,31 +158,6 @@
     ]
    },
    {
-    "key": "Forageable",
-    "name": "Durrry",
-    "rarity": "epic",
-    "levels": null,
-    "location": "random",
-    "unreleased": false,
-    "isNew": true,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 359,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Durr_L.webp",
-      "cost": 1500,
-      "drop": 0.0
-     },
-     {
-      "variant": "i",
-      "fggId": 360,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Durr_Infinite_L.webp",
-      "cost": 1800,
-      "drop": 0.0
-     }
-    ]
-   },
-   {
     "key": "Knight",
     "name": "Maddival",
     "rarity": "epic",
@@ -202,6 +177,31 @@
       "variant": "i",
       "fggId": 356,
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Knight_Infinite_L.webp",
+      "cost": 1800,
+      "drop": 0.0
+     }
+    ]
+   },
+   {
+    "key": "Forageable",
+    "name": "Durrry",
+    "rarity": "epic",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": true,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 359,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Durr_L.webp",
+      "cost": 1500,
+      "drop": 0.0
+     },
+     {
+      "variant": "i",
+      "fggId": 360,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Durr_Infinite_L.webp",
       "cost": 1800,
       "drop": 0.0
      }
@@ -355,6 +355,24 @@
     ]
    },
    {
+    "key": "StarLight",
+    "name": "Sweet Dreams",
+    "rarity": "mythic",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 301,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StarLight_L.webp",
+      "cost": 2000,
+      "drop": 0.0
+     }
+    ]
+   },
+   {
     "key": "DaffodilChurn",
     "name": "Mini Miku",
     "rarity": "mythic",
@@ -394,24 +412,6 @@
     ]
    },
    {
-    "key": "StarLight",
-    "name": "Sweet Dreams",
-    "rarity": "mythic",
-    "levels": null,
-    "location": "random",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 301,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StarLight_L.webp",
-      "cost": 2000,
-      "drop": 0.0
-     }
-    ]
-   },
-   {
     "key": "YortMelee",
     "name": "Zee",
     "rarity": "mythic",
@@ -425,6 +425,24 @@
       "fggId": 338,
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_ZeroPointPiece_ui_v3_1_Alpha_L.webp",
       "cost": 2000,
+      "drop": 0.0
+     }
+    ]
+   },
+   {
+    "key": "FeedJet",
+    "name": "Transponder Snail",
+    "rarity": "legendary",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 314,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_FeedJet_L.webp",
+      "cost": 1750,
       "drop": 0.0
      }
     ]
@@ -542,24 +560,6 @@
       "fggId": 329,
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_WhiteTiger_Cursed_L.webp",
       "cost": 2100,
-      "drop": 0.0
-     }
-    ]
-   },
-   {
-    "key": "FeedJet",
-    "name": "Transponder Snail",
-    "rarity": "legendary",
-    "levels": null,
-    "location": "random",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 314,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_FeedJet_L.webp",
-      "cost": 1750,
       "drop": 0.0
      }
     ]
@@ -1772,6 +1772,59 @@
     ]
    },
    {
+    "key": "IncreaseHeals",
+    "name": "Morgana",
+    "rarity": "epic",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 213,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_L.webp",
+      "cost": 1500,
+      "drop": 0.0
+     },
+     {
+      "variant": "gold",
+      "fggId": 215,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_Gold_L.webp",
+      "cost": 1800,
+      "drop": 0.0
+     },
+     {
+      "variant": "cheatmaster",
+      "fggId": 214,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_Cheatmaster_L.webp",
+      "cost": 1800,
+      "drop": 0.0
+     },
+     {
+      "variant": "hacker",
+      "fggId": 216,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_Hacker_L.webp",
+      "cost": 1800,
+      "drop": 0.0
+     },
+     {
+      "variant": "reaper",
+      "fggId": 217,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_BountyHunter_L.webp",
+      "cost": 1800,
+      "drop": 0.0
+     },
+     {
+      "variant": "tricktreat",
+      "fggId": 248,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_TrickTreat_L.webp",
+      "cost": 1800,
+      "drop": 0.0
+     }
+    ]
+   },
+   {
     "key": "WinnerA",
     "name": "Pond",
     "rarity": "epic",
@@ -1878,59 +1931,6 @@
     ]
    },
    {
-    "key": "IncreaseHeals",
-    "name": "Morgana",
-    "rarity": "epic",
-    "levels": null,
-    "location": "random",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 213,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_L.webp",
-      "cost": 1500,
-      "drop": 0.0
-     },
-     {
-      "variant": "gold",
-      "fggId": 215,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_Gold_L.webp",
-      "cost": 1800,
-      "drop": 0.0
-     },
-     {
-      "variant": "cheatmaster",
-      "fggId": 214,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_Cheatmaster_L.webp",
-      "cost": 1800,
-      "drop": 0.0
-     },
-     {
-      "variant": "hacker",
-      "fggId": 216,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_Hacker_L.webp",
-      "cost": 1800,
-      "drop": 0.0
-     },
-     {
-      "variant": "reaper",
-      "fggId": 217,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_BountyHunter_L.webp",
-      "cost": 1800,
-      "drop": 0.0
-     },
-     {
-      "variant": "tricktreat",
-      "fggId": 248,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_IncreaseHeals_TrickTreat_L.webp",
-      "cost": 1800,
-      "drop": 0.0
-     }
-    ]
-   },
-   {
     "key": "WinnerE",
     "name": "Honey",
     "rarity": "epic",
@@ -1979,6 +1979,59 @@
       "fggId": 272,
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_WinnerE_TrickTreat_L.webp",
       "cost": 1800,
+      "drop": 0.0
+     }
+    ]
+   },
+   {
+    "key": "8BitBlaster",
+    "name": "8-Bit",
+    "rarity": "rare",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 191,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_EightBitBlaster_L.webp",
+      "cost": 1250,
+      "drop": 0.0
+     },
+     {
+      "variant": "gold",
+      "fggId": 193,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_EightBitBlaster_Gold_L.webp",
+      "cost": 1500,
+      "drop": 0.0
+     },
+     {
+      "variant": "cheatmaster",
+      "fggId": 192,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_EightBitBlaster_Cheatmaster_L.webp",
+      "cost": 1500,
+      "drop": 0.0
+     },
+     {
+      "variant": "hacker",
+      "fggId": 117,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_EightBitBlaster_Hacker_L.webp",
+      "cost": 1500,
+      "drop": 0.0
+     },
+     {
+      "variant": "reaper",
+      "fggId": 212,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_8BitBlaster_BountyHunter_L.webp",
+      "cost": 1500,
+      "drop": 0.0
+     },
+     {
+      "variant": "tricktreat",
+      "fggId": 246,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_8BitBlaster_TrickTreat_L.webp",
+      "cost": 1500,
       "drop": 0.0
      }
     ]
@@ -2164,8 +2217,8 @@
     ]
    },
    {
-    "key": "8BitBlaster",
-    "name": "8-Bit",
+    "key": "StormScout",
+    "name": "Storm Scout",
     "rarity": "rare",
     "levels": null,
     "location": "random",
@@ -2174,43 +2227,43 @@
     "slots": [
      {
       "variant": "base",
-      "fggId": 191,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_EightBitBlaster_L.webp",
+      "fggId": 194,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_L.webp",
       "cost": 1250,
       "drop": 0.0
      },
      {
       "variant": "gold",
-      "fggId": 193,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_EightBitBlaster_Gold_L.webp",
+      "fggId": 196,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_Gold_L.webp",
       "cost": 1500,
       "drop": 0.0
      },
      {
       "variant": "cheatmaster",
-      "fggId": 192,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_EightBitBlaster_Cheatmaster_L.webp",
+      "fggId": 195,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_Cheatmaster_L.webp",
       "cost": 1500,
       "drop": 0.0
      },
      {
       "variant": "hacker",
-      "fggId": 117,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_EightBitBlaster_Hacker_L.webp",
+      "fggId": 118,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_Hacker_L.webp",
       "cost": 1500,
       "drop": 0.0
      },
      {
       "variant": "reaper",
-      "fggId": 212,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_8BitBlaster_BountyHunter_L.webp",
+      "fggId": 218,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_BountyHunter_L.webp",
       "cost": 1500,
       "drop": 0.0
      },
      {
       "variant": "tricktreat",
-      "fggId": 246,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_8BitBlaster_TrickTreat_L.webp",
+      "fggId": 247,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_TrickTreat_L.webp",
       "cost": 1500,
       "drop": 0.0
      }
@@ -2282,59 +2335,6 @@
       "variant": "tricktreat",
       "fggId": 255,
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_WinnerC_TrickTreat_L.webp",
-      "cost": 1500,
-      "drop": 0.0
-     }
-    ]
-   },
-   {
-    "key": "StormScout",
-    "name": "Storm Scout",
-    "rarity": "rare",
-    "levels": null,
-    "location": "random",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 194,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_L.webp",
-      "cost": 1250,
-      "drop": 0.0
-     },
-     {
-      "variant": "gold",
-      "fggId": 196,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_Gold_L.webp",
-      "cost": 1500,
-      "drop": 0.0
-     },
-     {
-      "variant": "cheatmaster",
-      "fggId": 195,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_Cheatmaster_L.webp",
-      "cost": 1500,
-      "drop": 0.0
-     },
-     {
-      "variant": "hacker",
-      "fggId": 118,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_Hacker_L.webp",
-      "cost": 1500,
-      "drop": 0.0
-     },
-     {
-      "variant": "reaper",
-      "fggId": 218,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_BountyHunter_L.webp",
-      "cost": 1500,
-      "drop": 0.0
-     },
-     {
-      "variant": "tricktreat",
-      "fggId": 247,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_StormScout_TrickTreat_L.webp",
       "cost": 1500,
       "drop": 0.0
      }
@@ -2446,71 +2446,29 @@
   ],
   "sprites": [
    {
-    "key": "Grim",
-    "name": "Grim",
+    "key": "BurntPeanut",
+    "name": "Burnt Peanut",
     "rarity": "mythic",
     "levels": {
-     "unit": "s",
+     "unit": "%",
      "values": [
-      3,
-      3.5,
-      4,
-      4.5,
-      5
+      20,
+      30,
+      40,
+      50,
+      60
      ]
     },
-    "location": "spriteChest",
+    "location": "relicChest",
     "unreleased": false,
     "isNew": false,
     "slots": [
      {
       "variant": "base",
-      "fggId": 78,
-      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Default_L.webp",
+      "fggId": 41,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_BurntPeanut_ui_L.webp",
       "cost": 6750,
-      "drop": 0.15
-     },
-     {
-      "variant": "gold",
-      "fggId": 81,
-      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Gold_L.webp",
-      "cost": 10000,
-      "drop": 0.01
-     },
-     {
-      "variant": "candy",
-      "fggId": 79,
-      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Candy_L.webp",
-      "cost": 10000,
-      "drop": 0.01
-     },
-     {
-      "variant": "galaxy",
-      "fggId": 80,
-      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Galaxy_L.webp",
-      "cost": 10000,
-      "drop": 0.01
-     },
-     {
-      "variant": "gem",
-      "fggId": 128,
-      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Gem_L.webp",
-      "cost": 10000,
-      "drop": 0.00099
-     },
-     {
-      "variant": "holofoil",
-      "fggId": 129,
-      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Holofoil_L.webp",
-      "cost": 10000,
-      "drop": 0.0
-     },
-     {
-      "variant": "cube",
-      "fggId": 130,
-      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Cube_L.webp",
-      "cost": 10000,
-      "drop": 0.0
+      "drop": 2.14
      }
     ]
    },
@@ -2591,56 +2549,71 @@
     ]
    },
    {
-    "key": "BurntPeanut",
-    "name": "Burnt Peanut",
-    "rarity": "mythic",
-    "levels": {
-     "unit": "%",
-     "values": [
-      20,
-      30,
-      40,
-      50,
-      60
-     ]
-    },
-    "location": "relicChest",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 41,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_BurntPeanut_ui_L.webp",
-      "cost": 6750,
-      "drop": 2.14
-     }
-    ]
-   },
-   {
-    "key": "CompanyStargazer",
-    "name": "Pollo",
+    "key": "Grim",
+    "name": "Grim",
     "rarity": "mythic",
     "levels": {
      "unit": "s",
      "values": [
-      6,
-      7,
-      8,
-      9,
-      10
+      3,
+      3.5,
+      4,
+      4.5,
+      5
      ]
     },
-    "location": "unknown",
+    "location": "spriteChest",
     "unreleased": false,
     "isNew": false,
     "slots": [
      {
       "variant": "base",
-      "fggId": 148,
-      "img": "/img/x/sprites/icons/T_Icon_BR_CompanyStargazer_Default_L.webp",
+      "fggId": 78,
+      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Default_L.webp",
       "cost": 6750,
-      "drop": 2.14
+      "drop": 0.15
+     },
+     {
+      "variant": "gold",
+      "fggId": 81,
+      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Gold_L.webp",
+      "cost": 10000,
+      "drop": 0.01
+     },
+     {
+      "variant": "candy",
+      "fggId": 79,
+      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Candy_L.webp",
+      "cost": 10000,
+      "drop": 0.01
+     },
+     {
+      "variant": "galaxy",
+      "fggId": 80,
+      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Galaxy_L.webp",
+      "cost": 10000,
+      "drop": 0.01
+     },
+     {
+      "variant": "gem",
+      "fggId": 128,
+      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Gem_L.webp",
+      "cost": 10000,
+      "drop": 0.00099
+     },
+     {
+      "variant": "holofoil",
+      "fggId": 129,
+      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Holofoil_L.webp",
+      "cost": 10000,
+      "drop": 0.0
+     },
+     {
+      "variant": "cube",
+      "fggId": 130,
+      "img": "/img/x/sprites/icons/T_Icon_BR_GrimReaper_Cube_L.webp",
+      "cost": 10000,
+      "drop": 0.0
      }
     ]
    },
@@ -2698,29 +2671,29 @@
     ]
    },
    {
-    "key": "FillerGrunt",
-    "name": "John Wick",
+    "key": "CompanyStargazer",
+    "name": "Pollo",
     "rarity": "mythic",
     "levels": {
      "unit": "s",
      "values": [
-      3,
-      3.5,
-      4,
-      4.5,
-      5
+      6,
+      7,
+      8,
+      9,
+      10
      ]
     },
-    "location": "spriteChest",
+    "location": "unknown",
     "unreleased": false,
     "isNew": false,
     "slots": [
      {
       "variant": "base",
-      "fggId": 138,
-      "img": "/img/x/sprites/icons/T_Icon_Reload_FillerGrunt_icon_L.webp",
+      "fggId": 148,
+      "img": "/img/x/sprites/icons/T_Icon_BR_CompanyStargazer_Default_L.webp",
       "cost": 6750,
-      "drop": 0.0
+      "drop": 2.14
      }
     ]
    },
@@ -2793,6 +2766,33 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_PedicureAntacid_L.webp",
       "cost": 6750,
       "drop": 2.14
+     }
+    ]
+   },
+   {
+    "key": "FillerGrunt",
+    "name": "John Wick",
+    "rarity": "mythic",
+    "levels": {
+     "unit": "s",
+     "values": [
+      3,
+      3.5,
+      4,
+      4.5,
+      5
+     ]
+    },
+    "location": "spriteChest",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 138,
+      "img": "/img/x/sprites/icons/T_Icon_Reload_FillerGrunt_icon_L.webp",
+      "cost": 6750,
+      "drop": 0.0
      }
     ]
    },
@@ -3000,61 +3000,6 @@
     ]
    },
    {
-    "key": "Llama",
-    "name": "Lootin' Llama",
-    "rarity": "legendary",
-    "levels": {
-     "unit": "%",
-     "values": [
-      5,
-      10,
-      15,
-      17,
-      20
-     ]
-    },
-    "location": "relicChest",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 151,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_ui_L.webp",
-      "cost": 4500,
-      "drop": 4.45
-     },
-     {
-      "variant": "gold",
-      "fggId": 152,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_Gold_ui_L.webp",
-      "cost": 6750,
-      "drop": 0.43
-     },
-     {
-      "variant": "candy",
-      "fggId": 153,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_Candy_ui_L.webp",
-      "cost": 6750,
-      "drop": 0.26
-     },
-     {
-      "variant": "galaxy",
-      "fggId": 154,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_Galaxy_ui_L.webp",
-      "cost": 6750,
-      "drop": 0.17
-     },
-     {
-      "variant": "gem",
-      "fggId": 155,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_Gem_ui_L.webp",
-      "cost": 6750,
-      "drop": 0.0
-     }
-    ]
-   },
-   {
     "key": "Peely",
     "name": "Peeky Peely",
     "rarity": "legendary",
@@ -3106,6 +3051,61 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Peely_Holofoil_ui_L.webp",
       "cost": 6750,
       "drop": 0.85
+     }
+    ]
+   },
+   {
+    "key": "Llama",
+    "name": "Lootin' Llama",
+    "rarity": "legendary",
+    "levels": {
+     "unit": "%",
+     "values": [
+      5,
+      10,
+      15,
+      17,
+      20
+     ]
+    },
+    "location": "relicChest",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 151,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_ui_L.webp",
+      "cost": 4500,
+      "drop": 4.45
+     },
+     {
+      "variant": "gold",
+      "fggId": 152,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_Gold_ui_L.webp",
+      "cost": 6750,
+      "drop": 0.43
+     },
+     {
+      "variant": "candy",
+      "fggId": 153,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_Candy_ui_L.webp",
+      "cost": 6750,
+      "drop": 0.26
+     },
+     {
+      "variant": "galaxy",
+      "fggId": 154,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_Galaxy_ui_L.webp",
+      "cost": 6750,
+      "drop": 0.17
+     },
+     {
+      "variant": "gem",
+      "fggId": 155,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Llama_Gem_ui_L.webp",
+      "cost": 6750,
+      "drop": 0.0
      }
     ]
    },
@@ -3441,52 +3441,6 @@
     ]
    },
    {
-    "key": "Air",
-    "name": "Air",
-    "rarity": "rare",
-    "levels": null,
-    "location": "mountains",
-    "unreleased": false,
-    "isNew": false,
-    "slots": [
-     {
-      "variant": "base",
-      "fggId": 74,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Default_L.webp",
-      "cost": 1800,
-      "drop": 0.0
-     },
-     {
-      "variant": "gold",
-      "fggId": 42,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Gold_L.webp",
-      "cost": 2700,
-      "drop": 0.53
-     },
-     {
-      "variant": "candy",
-      "fggId": 72,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Candy_L.webp",
-      "cost": 2700,
-      "drop": 0.53
-     },
-     {
-      "variant": "galaxy",
-      "fggId": 75,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Galaxy_L.webp",
-      "cost": 2700,
-      "drop": 0.43
-     },
-     {
-      "variant": "holofoil",
-      "fggId": 77,
-      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Holo_L.webp",
-      "cost": 2700,
-      "drop": 0.53
-     }
-    ]
-   },
-   {
     "key": "Water",
     "name": "Water",
     "rarity": "rare",
@@ -3764,6 +3718,52 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Fishy_Cube_L.webp",
       "cost": 2700,
       "drop": 0.21
+     }
+    ]
+   },
+   {
+    "key": "Air",
+    "name": "Air",
+    "rarity": "rare",
+    "levels": null,
+    "location": "mountains",
+    "unreleased": false,
+    "isNew": false,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 74,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Default_L.webp",
+      "cost": 1800,
+      "drop": 0.0
+     },
+     {
+      "variant": "gold",
+      "fggId": 42,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Gold_L.webp",
+      "cost": 2700,
+      "drop": 0.53
+     },
+     {
+      "variant": "candy",
+      "fggId": 72,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Candy_L.webp",
+      "cost": 2700,
+      "drop": 0.53
+     },
+     {
+      "variant": "galaxy",
+      "fggId": 75,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Galaxy_L.webp",
+      "cost": 2700,
+      "drop": 0.43
+     },
+     {
+      "variant": "holofoil",
+      "fggId": 77,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Air_Holo_L.webp",
+      "cost": 2700,
+      "drop": 0.53
      }
     ]
    }

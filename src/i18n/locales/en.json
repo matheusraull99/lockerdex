@@ -447,6 +447,10 @@
     "specialevent": {
       "label": "Special Event",
       "bonus": ""
+    },
+    "frozen": {
+      "label": "Frozen",
+      "bonus": ""
     }
   },
   "locations": {
@@ -1016,6 +1020,33 @@
       "ability": [
         "Vehicles you ride have extra health and consume fuel more slowly.",
         "The extra health increases with each level."
+      ]
+    },
+    "Glitch": {
+      "name": "Glitch",
+      "ability": [
+        "Upgrades a random item in your inventory with each level."
+      ]
+    },
+    "Snowman": {
+      "name": "Snowbud",
+      "ability": [
+        "Powers up your sliding with ice, allowing you to slide faster.",
+        "The speed increases with each level."
+      ]
+    },
+    "Cheer": {
+      "name": "Chiri",
+      "ability": [
+        "You revive and get revived by allies faster.",
+        "The revive speed increases with each level."
+      ]
+    },
+    "Habanero": {
+      "name": "Pepp",
+      "ability": [
+        "Sprinting grants Spicy for a few seconds.",
+        "The cooldown decreases with each level."
       ]
     }
   }

@@ -378,7 +378,8 @@
     "jeweled": { "label": "Fortune", "bonus": "Révèle les coffres à proximité." },
     "cursed": { "label": "Maudit", "bonus": "Augmente les chances de variantes rares d'esprits, mais l'eau vous inflige des dégâts." },
     "i": { "label": "Infini", "bonus": "" },
-    "specialevent": { "label": "Événement Spécial", "bonus": "" }
+    "specialevent": { "label": "Événement Spécial", "bonus": "" },
+    "frozen": { "label": "Gelé", "bonus": "" }
   },
   "locations": {
     "random": "Au hasard, dans les coffres et les largages de ravitaillement",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["Quand ton bouclier se brise, une Bulle de bouclier Jr. se déploie.", "Elle apparaît sur toi.", "La durée de la bulle augmente à chaque niveau."] },
     "Bookwyrm": { "name": "Specks", "ability": ["Les esprits de ton inventaire gagnent un pourcentage de l'EXP d'esprit que tu gagnes.", "Le pourcentage augmente à chaque niveau."] },
     "Triage": { "name": "Stitchup", "ability": ["Tous les effets de soin soignent davantage.", "Le bonus augmente à chaque niveau."] },
-    "Motorhead": { "name": "Fixem", "ability": ["Les véhicules que tu conduis ont plus de points de vie et consomment moins de carburant.", "Les points de vie en plus augmentent à chaque niveau."] }
+    "Motorhead": { "name": "Fixem", "ability": ["Les véhicules que tu conduis ont plus de points de vie et consomment moins de carburant.", "Les points de vie en plus augmentent à chaque niveau."] },
+    "Glitch": { "name": "Glitch", "ability": ["Améliore un objet aléatoire de l'inventaire du joueur à chaque montée de niveau !"] },
+    "Snowman": { "name": "Snowbud", "ability": ["Améliore ta glissade avec de la glace, te permettant de glisser plus vite.", "La vitesse augmente à chaque montée de niveau !"] },
+    "Cheer": { "name": "Chiri", "ability": ["Tu réanimes et te fais réanimer plus rapidement par tes alliés.", "La vitesse de réanimation augmente à chaque montée de niveau !"] },
+    "Habanero": { "name": "Pepp", "ability": ["Quand tu sprintes, obtiens Pimenté pendant quelques secondes.", "Temps de recharge réduit à chaque montée de niveau !"] }
   }
 }

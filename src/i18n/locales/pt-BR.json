@@ -447,6 +447,10 @@
     "specialevent": {
       "label": "Evento Especial",
       "bonus": ""
+    },
+    "frozen": {
+      "label": "Congelado",
+      "bonus": ""
     }
   },
   "locations": {
@@ -1016,6 +1020,33 @@
       "ability": [
         "Os veículos em que você anda têm vida extra e gastam combustível mais devagar.",
         "A vida extra aumenta a cada nível."
+      ]
+    },
+    "Glitch": {
+      "name": "Glitch",
+      "ability": [
+        "Melhora um item aleatório no inventário do jogador a cada subida de nível!"
+      ]
+    },
+    "Snowman": {
+      "name": "Snowbud",
+      "ability": [
+        "Potencializa sua deslizada com gelo, permitindo que você deslize mais rápido.",
+        "A velocidade aumenta a cada subida de nível!"
+      ]
+    },
+    "Cheer": {
+      "name": "Chiri",
+      "ability": [
+        "Você revive e revive seus aliados mais rápido.",
+        "A velocidade de reanimação aumenta a cada subida de nível!"
+      ]
+    },
+    "Habanero": {
+      "name": "Pepp",
+      "ability": [
+        "Quando você corre, ganha Apimentado por alguns segundos.",
+        "O tempo de recarga diminui a cada subida de nível!"
       ]
     }
   }

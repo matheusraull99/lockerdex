@@ -378,7 +378,8 @@
     "jeweled": { "label": "Fortune", "bonus": "顯示附近的寶箱。" },
     "cursed": { "label": "Cursed", "bonus": "提高稀有精靈變體的機率，但水會對你造成傷害。" },
     "i": { "label": "Infinite", "bonus": "" },
-    "specialevent": { "label": "特別活動", "bonus": "" }
+    "specialevent": { "label": "特別活動", "bonus": "" },
+    "frozen": { "label": "Frozen", "bonus": "" }
   },
   "locations": {
     "random": "隨機出現在寶箱和補給空投中",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["當你的護盾破裂時，一個護盾泡泡 Jr.", "會在你身上生成！", "每升一級，泡泡持續時間增加！"] },
     "Bookwyrm": { "name": "Specks", "ability": ["你背包中的精靈可以獲得你獲得的精靈經驗值的一定比例。", "每升一級，比例增加！"] },
     "Triage": { "name": "Stitchup", "ability": ["所有治療效果現在恢復更多生命值！", "每升一級，額外效果增加！"] },
-    "Motorhead": { "name": "Fixem", "ability": ["你駕駛的載具擁有額外生命值且燃料消耗更慢。", "每升一級，額外生命值增加！"] }
+    "Motorhead": { "name": "Fixem", "ability": ["你駕駛的載具擁有額外生命值且燃料消耗更慢。", "每升一級，額外生命值增加！"] },
+    "Glitch": { "name": "Glitch", "ability": ["每次升級時，升級玩家背包中的一個隨機物品！"] },
+    "Snowman": { "name": "Snowbud", "ability": ["用冰強化你的滑行，讓你可以滑得更快！", "每升一級，速度增加！"] },
+    "Cheer": { "name": "Chiri", "ability": ["你復活他人與被他人復活的速度變快！", "每升一級，復活速度增加！"] },
+    "Habanero": { "name": "Pepp", "ability": ["當你衝刺時，會獲得幾秒鐘的勁辣效果！", "每升一級，冷卻時間減少！"] }
   }
 }

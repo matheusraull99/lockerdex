@@ -378,7 +378,8 @@
     "jeweled": { "label": "Fortuna", "bonus": "Revela los cofres cercanos." },
     "cursed": { "label": "Maldito", "bonus": "Aumenta la probabilidad de variantes raras de espíritus, pero el agua te hace daño." },
     "i": { "label": "Infinite", "bonus": "" },
-    "specialevent": { "label": "Evento especial", "bonus": "" }
+    "specialevent": { "label": "Evento especial", "bonus": "" },
+    "frozen": { "label": "Congelado", "bonus": "" }
   },
   "locations": {
     "random": "Al azar, en cofres y entregas de suministros",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["Cuando tu escudo se rompe, una burbuja de escudo jr.", "¡aparece sobre ti!", "¡La duración de la burbuja aumenta con cada Subida de Nivel!"] },
     "Bookwyrm": { "name": "Specks", "ability": ["Los espíritus en tu inventario obtienen un porcentaje del PE de espíritu que obtienes.", "¡El porcentaje aumenta con cada Subida de Nivel!"] },
     "Triage": { "name": "Stitchup", "ability": ["¡Todos los efectos de curación ahora curan más!", "¡La bonificación aumenta con cada Subida de Nivel!"] },
-    "Motorhead": { "name": "Fixem", "ability": ["Los vehículos que conduces tienen salud adicional y consumen combustible más lentamente.", "¡La salud adicional aumenta con cada Subida de Nivel!"] }
+    "Motorhead": { "name": "Fixem", "ability": ["Los vehículos que conduces tienen salud adicional y consumen combustible más lentamente.", "¡La salud adicional aumenta con cada Subida de Nivel!"] },
+    "Glitch": { "name": "Glitch", "ability": ["¡Mejora un objeto aleatorio en el inventario del jugador con cada Subida de Nivel!"] },
+    "Snowman": { "name": "Snowbud", "ability": ["Potencia tu deslizamiento con hielo, lo que te permite deslizarte más rápido.", "¡La velocidad aumenta con cada Subida de Nivel!"] },
+    "Cheer": { "name": "Chiri", "ability": ["Reviges y reviges a tus aliados más rápido.", "¡La velocidad de revivir aumenta con cada Subida de Nivel!"] },
+    "Habanero": { "name": "Pepp", "ability": ["Cuando corres, obtienes Efecto picante durante unos segundos.", "¡El tiempo de recarga disminuye con cada Subida de Nivel!"] }
   }
 }

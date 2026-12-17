@@ -378,7 +378,8 @@
     "jeweled": { "label": "Fortune", "bonus": "Hiện các rương ở gần." },
     "cursed": { "label": "Cursed", "bonus": "Tăng cơ hội gặp biến thể sprite hiếm, nhưng nước sẽ gây sát thương cho bạn." },
     "i": { "label": "Infinite", "bonus": "" },
-    "specialevent": { "label": "Sự kiện đặc biệt", "bonus": "" }
+    "specialevent": { "label": "Sự kiện đặc biệt", "bonus": "" },
+    "frozen": { "label": "Frozen", "bonus": "" }
   },
   "locations": {
     "random": "Ngẫu nhiên, trong rương và thùng tiếp tế",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["Khi khiên của bạn vỡ, một Bong bóng Khiên Jr. sẽ được triển khai.", "Nó xuất hiện ngay trên người bạn.", "Thời gian của bong bóng tăng theo mỗi cấp."] },
     "Bookwyrm": { "name": "Specks", "ability": ["Các sprite trong túi đồ nhận một phần trăm EXP sprite bạn kiếm được.", "Phần trăm tăng theo mỗi cấp."] },
     "Triage": { "name": "Stitchup", "ability": ["Mọi hiệu ứng hồi máu đều hồi nhiều hơn.", "Phần thưởng tăng theo mỗi cấp."] },
-    "Motorhead": { "name": "Fixem", "ability": ["Phương tiện bạn đi có thêm máu và tốn ít nhiên liệu hơn.", "Lượng máu thêm tăng theo mỗi cấp."] }
+    "Motorhead": { "name": "Fixem", "ability": ["Phương tiện bạn đi có thêm máu và tốn ít nhiên liệu hơn.", "Lượng máu thêm tăng theo mỗi cấp."] },
+    "Glitch": { "name": "Glitch", "ability": ["Nâng cấp một vật phẩm ngẫu nhiên trong túi đồ của người chơi với mỗi lần lên cấp!"] },
+    "Snowman": { "name": "Snowbud", "ability": ["Cường hóa khả năng trượt bằng băng, giúp bạn trượt nhanh hơn.", "Tốc độ tăng theo mỗi lần lên cấp!"] },
+    "Cheer": { "name": "Chiri", "ability": ["Bạn tự hồi sinh và hồi sinh đồng đội nhanh hơn.", "Tốc độ hồi sinh tăng theo mỗi lần lên cấp!"] },
+    "Habanero": { "name": "Pepp", "ability": ["Khi bạn chạy nước rút, nhận trạng thái Cay trong vài giây.", "Giảm thời gian hồi chiêu theo mỗi lần lên cấp!"] }
   }
 }

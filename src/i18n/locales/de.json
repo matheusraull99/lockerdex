@@ -378,7 +378,8 @@
     "jeweled": { "label": "Glück", "bonus": "Zeigt Truhen in der Nähe an." },
     "cursed": { "label": "Verflucht", "bonus": "Erhöht die Chance auf seltene Geister-Varianten, aber Wasser fügt dir Schaden zu." },
     "i": { "label": "Unendlich", "bonus": "" },
-    "specialevent": { "label": "Spezialereignis", "bonus": "" }
+    "specialevent": { "label": "Spezialereignis", "bonus": "" },
+    "frozen": { "label": "Gefroren", "bonus": "" }
   },
   "locations": {
     "random": "Zufällig, in Truhen und Nachschublieferungen",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["Wenn dein Schild zerbricht, spawnt eine", "Schildblase (Jr.) über dir!", "Die Blasendauer erhöht sich mit jedem Stufenaufstieg!"] },
     "Bookwyrm": { "name": "Specks", "ability": ["Sprites in deinem Inventar erhalten einen Prozentsatz der Sprite-EP, die du erhältst.", "Der Prozentsatz erhöht sich mit jedem Stufenaufstieg!"] },
     "Triage": { "name": "Stitchup", "ability": ["Alle Heilungseffekte heilen jetzt mehr!", "Der Bonus erhöht sich mit jedem Stufenaufstieg!"] },
-    "Motorhead": { "name": "Fixem", "ability": ["Fahrzeuge, die du fährst, haben mehr Leben und verbrauchen langsamer Kraftstoff.", "Das Extraleben erhöht sich mit jedem Stufenaufstieg!"] }
+    "Motorhead": { "name": "Fixem", "ability": ["Fahrzeuge, die du fährst, haben mehr Leben und verbrauchen langsamer Kraftstoff.", "Das Extraleben erhöht sich mit jedem Stufenaufstieg!"] },
+    "Glitch": { "name": "Glitch", "ability": ["Verbessert bei jedem Stufenaufstieg einen zufälligen Gegenstand im Inventar des Spielers!"] },
+    "Snowman": { "name": "Snowbud", "ability": ["Verstärke dein Rutschen mit Eis, wodurch du schneller rutschst.", "Die Geschwindigkeit erhöht sich mit jedem Stufenaufstieg!"] },
+    "Cheer": { "name": "Chiri", "ability": ["Du wirst schneller wiederbelebt und belebst deine Verbündeten schneller wieder.", "Die Wiederbelebungsgeschwindigkeit erhöht sich mit jedem Stufenaufstieg!"] },
+    "Habanero": { "name": "Pepp", "ability": ["Wenn du sprintest, erhältst du für einige Sekunden Scharf.", "Verringerte Abklingzeit mit jedem Stufenaufstieg!"] }
   }
 }

@@ -378,7 +378,8 @@
     "jeweled": { "label": "Fortuna", "bonus": "Revela los cofres cercanos." },
     "cursed": { "label": "Maldito", "bonus": "Aumenta la probabilidad de variantes raras de espíritus, pero el agua te hace daño." },
     "i": { "label": "Infinito", "bonus": "" },
-    "specialevent": { "label": "Evento especial", "bonus": "" }
+    "specialevent": { "label": "Evento especial", "bonus": "" },
+    "frozen": { "label": "Congelado", "bonus": "" }
   },
   "locations": {
     "random": "Al azar, en cofres y envíos de suministros",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["Cuando tu escudo se rompe, aparece una miniburbuja de escudo", "¡sobre ti!", "¡La duración de la burbuja aumenta con cada Subida de Nivel!"] },
     "Bookwyrm": { "name": "Specks", "ability": ["Los sprites en tu inventario obtienen un porcentaje de la EXP de sprite que consigues.", "¡El porcentaje aumenta con cada Subida de Nivel!"] },
     "Triage": { "name": "Stitchup", "ability": ["¡Todos los efectos curativos ahora curan más!", "¡La bonificación aumenta con cada Subida de Nivel!"] },
-    "Motorhead": { "name": "Fixem", "ability": ["Los vehículos que conduzcas tienen salud adicional y consumen combustible más lentamente.", "¡La salud adicional aumenta con cada Subida de Nivel!"] }
+    "Motorhead": { "name": "Fixem", "ability": ["Los vehículos que conduzcas tienen salud adicional y consumen combustible más lentamente.", "¡La salud adicional aumenta con cada Subida de Nivel!"] },
+    "Glitch": { "name": "Glitch", "ability": ["¡Mejora un objeto aleatorio del inventario del jugador con cada Subida de Nivel!"] },
+    "Snowman": { "name": "Snowbud", "ability": ["¡Potencia tu deslizamiento con hielo para deslizarte más rápido!", "¡La velocidad aumenta con cada Subida de Nivel!"] },
+    "Cheer": { "name": "Chiri", "ability": ["Revives y eres revivido por tus aliados más rápidamente.", "¡La velocidad de reanimación aumenta con cada Subida de Nivel!"] },
+    "Habanero": { "name": "Pepp", "ability": ["Al esprintar, obtienes el efecto picante durante unos segundos.", "¡El tiempo de reutilización disminuye con cada Subida de Nivel!"] }
   }
 }

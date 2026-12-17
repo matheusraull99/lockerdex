@@ -22,6 +22,11 @@
     "key": "specialevent",
     "color": "#e063f7",
     "name": "Special Event"
+   },
+   {
+    "key": "frozen",
+    "color": "#63e5f7",
+    "name": "Frozen"
    }
   ],
   "sprites": [
@@ -32,7 +37,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -47,6 +52,47 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Infinity_Infinite_L.webp",
       "cost": 2400,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 372,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Infinity_Frozen_L.webp",
+      "cost": 2400,
+      "drop": 0.0,
+      "unreleased": true
+     }
+    ]
+   },
+   {
+    "key": "Glitch",
+    "name": "Glitch",
+    "rarity": "mythic",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": true,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 364,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Glitch_L.webp",
+      "cost": 2000,
+      "drop": 0.0
+     },
+     {
+      "variant": "i",
+      "fggId": 365,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Glitch_Infinite_L.webp",
+      "cost": 2400,
+      "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 376,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Glitch_Frozen_L.webp",
+      "cost": 2400,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -57,7 +103,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -79,6 +125,14 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Nox_Special_L.webp",
       "cost": 2100,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 367,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Nox_Frozen_L.webp",
+      "cost": 2100,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -89,7 +143,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -104,6 +158,14 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Commando_Infinite_L.webp",
       "cost": 2100,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 380,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Commando_Frozen_L.webp",
+      "cost": 2100,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -114,7 +176,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -129,6 +191,47 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Assassin_Infinite_L.webp",
       "cost": 2100,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 369,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Assassin_Frozen_L.webp",
+      "cost": 2100,
+      "drop": 0.0,
+      "unreleased": true
+     }
+    ]
+   },
+   {
+    "key": "Snowman",
+    "name": "Snowbud",
+    "rarity": "legendary",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": true,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 378,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Snowman_L.webp",
+      "cost": 1750,
+      "drop": 0.0
+     },
+     {
+      "variant": "i",
+      "fggId": 379,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Snowman_Infinite_L.webp",
+      "cost": 2100,
+      "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 366,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Snowman_Frozen_L.webp",
+      "cost": 2100,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -139,7 +242,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -154,6 +257,14 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Burdee_Infinite_L.webp",
       "cost": 1800,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 382,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Burdee_Frozen_L.webp",
+      "cost": 1800,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -164,7 +275,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -179,6 +290,14 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Knight_Infinite_L.webp",
       "cost": 1800,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 371,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Knight_Frozen_L.webp",
+      "cost": 1800,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -189,7 +308,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -204,6 +323,47 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Durr_Infinite_L.webp",
       "cost": 1800,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 377,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Durr_Frozen_L.webp",
+      "cost": 1800,
+      "drop": 0.0,
+      "unreleased": true
+     }
+    ]
+   },
+   {
+    "key": "Cheer",
+    "name": "Chiri",
+    "rarity": "epic",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": true,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 373,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Cheer_L.webp",
+      "cost": 1500,
+      "drop": 0.0
+     },
+     {
+      "variant": "i",
+      "fggId": 374,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Cheer_Infinite_L.webp",
+      "cost": 1800,
+      "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 381,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Cheer_Frozen_L.webp",
+      "cost": 1800,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -214,7 +374,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -229,6 +389,14 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Owl_Infinite_L.webp",
       "cost": 1500,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 370,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Owl_Frozen_L.webp",
+      "cost": 1500,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -239,7 +407,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -254,6 +422,14 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Dr_Infinite_L.webp",
       "cost": 1500,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 361,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Dr_Frozen_L.webp",
+      "cost": 1500,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    },
@@ -264,7 +440,7 @@
     "levels": null,
     "location": "random",
     "unreleased": false,
-    "isNew": true,
+    "isNew": false,
     "slots": [
      {
       "variant": "base",
@@ -279,6 +455,47 @@
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Motorhead_Infinite_L.webp",
       "cost": 1500,
       "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 368,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Motorhead_Frozen_L.webp",
+      "cost": 1500,
+      "drop": 0.0,
+      "unreleased": true
+     }
+    ]
+   },
+   {
+    "key": "Habanero",
+    "name": "Pepp",
+    "rarity": "rare",
+    "levels": null,
+    "location": "random",
+    "unreleased": false,
+    "isNew": true,
+    "slots": [
+     {
+      "variant": "base",
+      "fggId": 362,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Habanero_L.webp",
+      "cost": 1250,
+      "drop": 0.0
+     },
+     {
+      "variant": "i",
+      "fggId": 363,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Habanero_Infinite_L.webp",
+      "cost": 1500,
+      "drop": 0.0
+     },
+     {
+      "variant": "frozen",
+      "fggId": 375,
+      "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Habanero_Frozen_L.webp",
+      "cost": 1500,
+      "drop": 0.0,
+      "unreleased": true
      }
     ]
    }

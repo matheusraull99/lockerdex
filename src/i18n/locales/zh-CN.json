@@ -378,7 +378,8 @@
     "jeweled": { "label": "财富", "bonus": "显示附近的宝箱。" },
     "cursed": { "label": "诅咒", "bonus": "提高稀有精灵变体的几率，但水会对你造成伤害。" },
     "i": { "label": "无限", "bonus": "" },
-    "specialevent": { "label": "特别活动", "bonus": "" }
+    "specialevent": { "label": "特别活动", "bonus": "" },
+    "frozen": { "label": "冰冻", "bonus": "" }
   },
   "locations": {
     "random": "随机出现在宝箱和补给空投中",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["当你的护盾破裂时，一个小型护盾泡泡", "会在你头上生成！", "每升一级，泡泡持续时间就会增加！"] },
     "Bookwyrm": { "name": "Specks", "ability": ["你背包中的精灵将获得你所获得的精灵经验值的一定比例。", "每升一级，比例就会增加！"] },
     "Triage": { "name": "Stitchup", "ability": ["所有治疗效果现在可以恢复更多生命值！", "每升一级，额外效果就会增加！"] },
-    "Motorhead": { "name": "Fixem", "ability": ["你驾驶的载具拥有额外生命值且燃料消耗更慢。", "每升一级，额外生命值就会增加！"] }
+    "Motorhead": { "name": "Fixem", "ability": ["你驾驶的载具拥有额外生命值且燃料消耗更慢。", "每升一级，额外生命值就会增加！"] },
+    "Glitch": { "name": "Glitch", "ability": ["每升一级，都会随机升级玩家背包中的一件物品！"] },
+    "Snowman": { "name": "Snowbud", "ability": ["用冰强化你的滑行，使你滑行得更快。", "每升一级，速度就会增加！"] },
+    "Cheer": { "name": "Chiri", "ability": ["你复活队友以及被队友复活的速度更快。", "每升一级，复活速度就会增加！"] },
+    "Habanero": { "name": "Pepp", "ability": ["当你冲刺时，会获得几秒钟的辣味效果。", "每升一级，冷却时间就会减少！"] }
   }
 }

@@ -378,7 +378,8 @@
     "jeweled": { "label": "Fortuna", "bonus": "Rivela i forzieri vicini." },
     "cursed": { "label": "Maledetto", "bonus": "Aumenta la probabilità di varianti rare degli spiritelli, ma l'acqua ti danneggia." },
     "i": { "label": "Infinite", "bonus": "" },
-    "specialevent": { "label": "Evento speciale", "bonus": "" }
+    "specialevent": { "label": "Evento speciale", "bonus": "" },
+    "frozen": { "label": "Congelato", "bonus": "" }
   },
   "locations": {
     "random": "Casuale, nei forzieri e nei rifornimenti",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["Quando il tuo scudo si rompe, appare una bolla scudo jr.", "sopra di te!", "La durata della bolla aumenta a ogni Aumento di livello!"] },
     "Bookwyrm": { "name": "Specks", "ability": ["Gli Sprite nel tuo inventario ottengono una percentuale di XP Sprite che guadagni.", "La percentuale aumenta a ogni Aumento di livello!"] },
     "Triage": { "name": "Stitchup", "ability": ["Tutti gli effetti di cura ora curano di più!", "Il bonus aumenta a ogni Aumento di livello!"] },
-    "Motorhead": { "name": "Fixem", "ability": ["I veicoli che guidi hanno salute extra e consumano carburante più lentamente.", "La salute extra aumenta a ogni Aumento di livello!"] }
+    "Motorhead": { "name": "Fixem", "ability": ["I veicoli che guidi hanno salute extra e consumano carburante più lentamente.", "La salute extra aumenta a ogni Aumento di livello!"] },
+    "Glitch": { "name": "Glitch", "ability": ["Aggiorna un oggetto casuale nell'inventario del giocatore a ogni Aumento di livello!"] },
+    "Snowman": { "name": "Snowbud", "ability": ["Potenzia la tua scivolata con il ghiaccio, permettendoti di scivolare più velocemente.", "La velocità aumenta a ogni Aumento di livello!"] },
+    "Cheer": { "name": "Chiri", "ability": ["Rianimi e vieni rianimato dai tuoi alleati più velocemente.", "La velocità di rianimazione aumenta a ogni Aumento di livello!"] },
+    "Habanero": { "name": "Pepp", "ability": ["Quando scatti, ottieni Speziato per alcuni secondi.", "Il tempo di recupero diminuisce a ogni Aumento di livello!"] }
   }
 }

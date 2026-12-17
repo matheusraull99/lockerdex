@@ -378,7 +378,8 @@
     "jeweled": { "label": "행운", "bonus": "근처 상자를 표시해요." },
     "cursed": { "label": "저주", "bonus": "희귀한 정령 변형이 나올 확률이 올라가지만, 물에 닿으면 피해를 입어요." },
     "i": { "label": "인피니트", "bonus": "" },
-    "specialevent": { "label": "스페셜 이벤트", "bonus": "" }
+    "specialevent": { "label": "스페셜 이벤트", "bonus": "" },
+    "frozen": { "label": "프로즌", "bonus": "" }
   },
   "locations": {
     "random": "무작위, 상자와 보급품에서",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["방패가 깨지면 소형 방패 거품이", "캐릭터 위치에 생성돼요!", "레벨이 오를수록 거품 지속 시간이 늘어나요!"] },
     "Bookwyrm": { "name": "Specks", "ability": ["인벤토리에 있는 정령들이 획득하는 정령 XP의 일정 비율을 얻어요.", "레벨이 오를수록 비율이 늘어나요!"] },
     "Triage": { "name": "Stitchup", "ability": ["모든 치유 효과의 치유량이 늘어나요!", "레벨이 오를수록 보너스가 늘어나요!"] },
-    "Motorhead": { "name": "Fixem", "ability": ["타고 있는 탈것의 체력이 늘어나고 연료가 더 천천히 소모돼요.", "레벨이 오를수록 추가 체력이 늘어나요!"] }
+    "Motorhead": { "name": "Fixem", "ability": ["타고 있는 탈것의 체력이 늘어나고 연료가 더 천천히 소모돼요.", "레벨이 오를수록 추가 체력이 늘어나요!"] },
+    "Glitch": { "name": "Glitch", "ability": ["레벨이 오를 때마다 플레이어 인벤토리에 있는 무작위 아이템이 업그레이드돼요!"] },
+    "Snowman": { "name": "Snowbud", "ability": ["얼음으로 미끄러지기 능력이 강화되어 더 빠르게 미끄러질 수 있어요.", "레벨이 오를수록 속도가 늘어나요!"] },
+    "Cheer": { "name": "Chiri", "ability": ["자신과 아군을 더 빠르게 부활시켜요.", "레벨이 오를수록 부활 속도가 늘어나요!"] },
+    "Habanero": { "name": "Pepp", "ability": ["질주할 때 몇 초 동안 매운맛 효과를 얻어요.", "레벨이 오를수록 재사용 대기시간이 줄어들어요!"] }
   }
 }

@@ -378,7 +378,8 @@
     "jeweled": { "label": "Valioso", "bonus": "Revela Baús próximos." },
     "cursed": { "label": "Maldito", "bonus": "Aumenta a probabilidade de variantes raras de elementais, mas a água causa-te dano." },
     "i": { "label": "Infinita", "bonus": "" },
-    "specialevent": { "label": "Evento Especial", "bonus": "" }
+    "specialevent": { "label": "Evento Especial", "bonus": "" },
+    "frozen": { "label": "Congelado", "bonus": "" }
   },
   "locations": {
     "random": "Aleatório, em baús e entregas de abastecimentos",
@@ -473,6 +474,10 @@
     "Knight": { "name": "Maddival", "ability": ["Quando o teu escudo quebra, uma bolha de escudo jr.", "aparece em cima de ti!", "Duração da bolha aumentada a cada subida de nível!"] },
     "Bookwyrm": { "name": "Specks", "ability": ["Os elementais no teu inventário ganham uma percentagem da XP de elemental que ganhas.", "Percentagem aumentada a cada subida de nível!"] },
     "Triage": { "name": "Stitchup", "ability": ["Todos os efeitos de cura curam agora mais!", "Bónus aumentado a cada subida de nível!"] },
-    "Motorhead": { "name": "Fixem", "ability": ["Os veículos que conduzes têm vida extra e consomem combustível mais devagar.", "Vida extra aumentada a cada subida de nível!"] }
+    "Motorhead": { "name": "Fixem", "ability": ["Os veículos que conduzes têm vida extra e consomem combustível mais devagar.", "Vida extra aumentada a cada subida de nível!"] },
+    "Glitch": { "name": "Glitch", "ability": ["Melhora um item aleatório no inventário do jogador a cada subida de nível!"] },
+    "Snowman": { "name": "Snowbud", "ability": ["Melhora a tua deslizada com gelo, permitindo deslizar mais rápido.", "Velocidade aumentada a cada subida de nível!"] },
+    "Cheer": { "name": "Chiri", "ability": ["Revives e és revivido pelos aliados mais rapidamente.", "Velocidade de revivescimento aumentada a cada subida de nível!"] },
+    "Habanero": { "name": "Pepp", "ability": ["Quando decides correr, ganhas Malagueta durante alguns segundos.", "Tempo de recarga diminuído a cada subida de nível!"] }
   }
 }

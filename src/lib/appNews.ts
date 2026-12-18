@@ -11,6 +11,11 @@ export interface AppNewsItem {
 
 export const APP_NEWS: AppNewsItem[] = [
   {
+    date: "2026-12-17",
+    pt: ["Glitch, Snowbud, Chiri e Pepp", "4 elementais novos na Infinite T1 (agora são 14) e a variante Congelado, que entraram no álbum sozinhos."],
+    en: ["Glitch, Snowbud, Chiri and Pepp", "4 new Sprites in Infinite S1 (14 in total now) and the Frozen variant, added to the album automatically."],
+  },
+  {
     date: "2026-12-06",
     pt: ["Fortnite Infinite chegou ao álbum", "A temporada nova (Infinite T1) com 10 elementais (Fin, Nox, Dirk, Cammo, Burdie, Durrry, Maddival, Specks, Stitchup e Fixem) e as variantes Infinito e Evento Especial."],
     en: ["Fortnite Infinite is in the album", "The new season (Infinite S1) with 10 Sprites (Fin, Nox, Dirk, Cammo, Burdie, Durrry, Maddival, Specks, Stitchup and Fixem) and the Infinite and Special Event variants."],

@@ -131,8 +131,7 @@
       "fggId": 367,
       "img": "/img/x/sprites/icons/T_Icon_BR_Creature_Sprite_Nox_Frozen_L.webp",
       "cost": 2100,
-      "drop": 0.0,
-      "unreleased": true
+      "drop": 0.0
      }
     ]
    },
